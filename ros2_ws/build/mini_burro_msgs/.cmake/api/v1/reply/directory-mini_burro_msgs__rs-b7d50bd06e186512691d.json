@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "mini_burro_msgs__rs",
+		"source" : "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/mini_burro_msgs__rs"
+	}
+}

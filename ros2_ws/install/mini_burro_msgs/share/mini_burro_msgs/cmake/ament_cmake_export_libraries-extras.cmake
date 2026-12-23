@@ -1,0 +1,1 @@
+/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/ament_cmake_export_libraries/ament_cmake_export_libraries-extras.cmake

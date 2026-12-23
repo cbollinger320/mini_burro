@@ -1,0 +1,1 @@
+/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/proximity__rosidl_typesupport_introspection_cpp.hpp

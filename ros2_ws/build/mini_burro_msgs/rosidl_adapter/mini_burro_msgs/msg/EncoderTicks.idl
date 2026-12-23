@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from mini_burro_msgs/msg/EncoderTicks.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module mini_burro_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "ROS receipt time, followed by the original wrapping micros() value.")
+    struct EncoderTicks {
+      std_msgs::msg::Header header;
+
+      uint32 zumo_us;
+
+      int32 left;
+
+      int32 right;
+    };
+  };
+};

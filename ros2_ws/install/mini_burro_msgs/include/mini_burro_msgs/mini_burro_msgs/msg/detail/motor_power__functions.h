@@ -1,0 +1,1 @@
+/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__functions.h

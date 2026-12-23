@@ -1,0 +1,285 @@
+[0.086s] Invoking command in '/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs
+[1.483s] -- The C compiler identification is GNU 11.4.0
+[2.345s] -- The CXX compiler identification is GNU 11.4.0
+[2.399s] -- Detecting C compiler ABI info
+[2.857s] -- Detecting C compiler ABI info - done
+[2.886s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.890s] -- Detecting C compile features
+[2.894s] -- Detecting C compile features - done
+[2.913s] -- Detecting CXX compiler ABI info
+[3.338s] -- Detecting CXX compiler ABI info - done
+[3.371s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.372s] -- Detecting CXX compile features
+[3.374s] -- Detecting CXX compile features - done
+[3.444s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.290s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.659s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[5.053s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[5.086s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.166s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.582s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.950s] -- Found std_msgs: 4.9.2 (/opt/ros/humble/share/std_msgs/cmake)
+[7.701s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[8.957s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[10.547s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[10.671s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[10.693s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[10.840s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[10.841s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[10.842s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[10.843s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so
+[10.952s] -- Found PythonExtra: .so  
+[11.737s] -- Configuring done
+[12.014s] -- Generating done
+[12.073s] -- Build files have been written to: /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs
+[12.098s] Invoked command in '/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs
+[12.109s] Invoking command in '/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs -- -j4 -l4
+[12.344s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[12.417s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[12.436s] [  5%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[12.535s] [  5%] Built target ament_cmake_python_symlink_mini_burro_msgs
+[14.587s] running egg_info
+[14.595s] creating mini_burro_msgs.egg-info
+[14.596s] writing mini_burro_msgs.egg-info/PKG-INFO
+[14.598s] writing dependency_links to mini_burro_msgs.egg-info/dependency_links.txt
+[14.600s] writing top-level names to mini_burro_msgs.egg-info/top_level.txt
+[14.601s] writing manifest file 'mini_burro_msgs.egg-info/SOURCES.txt'
+[14.620s] reading manifest file 'mini_burro_msgs.egg-info/SOURCES.txt'
+[14.624s] writing manifest file 'mini_burro_msgs.egg-info/SOURCES.txt'
+[14.707s] [  5%] Built target mini_burro_msgs__rs
+[14.799s] [  5%] Built target ament_cmake_python_build_mini_burro_msgs_egg
+[15.600s] [  5%] Built target mini_burro_msgs__cpp
+[15.656s] [  7%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[15.712s] [  8%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[15.745s] [ 10%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[15.811s] [ 12%] [32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/imu_counts__functions.c.o[0m
+[16.525s] [ 14%] [32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/encoder_ticks__functions.c.o[0m
+[16.950s] [ 16%] [32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity__functions.c.o[0m
+[17.463s] [ 17%] [32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__functions.c.o[0m
+[17.796s] [ 19%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mini_burro_msgs/msg/imu_counts__type_support.cpp.o[0m
+[17.852s] [ 21%] [32m[1mLinking C shared library libmini_burro_msgs__rosidl_generator_c.so[0m
+[18.198s] [ 21%] Built target mini_burro_msgs__rosidl_generator_c
+[18.279s] [ 23%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[18.536s] [ 25%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/imu_counts__type_support.cpp.o[0m
+[18.708s] [ 26%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mini_burro_msgs/msg/detail/dds_fastrtps/imu_counts__type_support.cpp.o[0m
+[20.496s] [ 28%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mini_burro_msgs/msg/encoder_ticks__type_support.cpp.o[0m
+[20.818s] [ 30%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp.o[0m
+[21.123s] [ 32%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/encoder_ticks__type_support.cpp.o[0m
+[21.529s] [ 33%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity__type_support.cpp.o[0m
+[21.997s] [ 35%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/motor_power__type_support.cpp.o[0m
+[22.047s] [ 37%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/encoder_ticks__type_support.cpp.o[0m
+[22.468s] [ 39%] [32m[1mLinking CXX shared library libmini_burro_msgs__rosidl_typesupport_c.so[0m
+[22.723s] [ 41%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mini_burro_msgs/msg/proximity__type_support.cpp.o[0m
+[22.750s] [ 42%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mini_burro_msgs/msg/detail/dds_fastrtps/encoder_ticks__type_support.cpp.o[0m
+[22.818s] [ 42%] Built target mini_burro_msgs__rosidl_typesupport_c
+[22.901s] [ 44%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[25.266s] [ 46%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/proximity__type_support.cpp.o[0m
+[25.571s] [ 48%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mini_burro_msgs/msg/motor_power__type_support.cpp.o[0m
+[26.226s] [ 50%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mini_burro_msgs/msg/detail/dds_fastrtps/proximity__type_support.cpp.o[0m
+[26.829s] [ 51%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mini_burro_msgs/msg/detail/imu_counts__type_support_c.cpp.o[0m
+[27.556s] [ 53%] [32m[1mLinking CXX shared library libmini_burro_msgs__rosidl_typesupport_cpp.so[0m
+[27.978s] [ 53%] Built target mini_burro_msgs__rosidl_typesupport_cpp
+[28.096s] [ 55%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mini_burro_msgs/msg/detail/dds_fastrtps/motor_power__type_support.cpp.o[0m
+[28.388s] [ 57%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/motor_power__type_support.cpp.o[0m
+[30.094s] [ 58%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[30.198s] [ 60%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mini_burro_msgs/msg/detail/encoder_ticks__type_support_c.cpp.o[0m
+[30.944s] [ 62%] [32m[1mLinking CXX shared library libmini_burro_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[31.618s] [ 62%] Built target mini_burro_msgs__rosidl_typesupport_fastrtps_cpp
+[31.681s] [ 64%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mini_burro_msgs/msg/detail/proximity__type_support_c.cpp.o[0m
+[31.976s] [ 66%] [32m[1mLinking CXX shared library libmini_burro_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[32.663s] [ 66%] Built target mini_burro_msgs__rosidl_typesupport_introspection_cpp
+[32.778s] [ 67%] [32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mini_burro_msgs/msg/detail/motor_power__type_support_c.cpp.o[0m
+[33.670s] [ 69%] [32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/imu_counts__type_support.c.o[0m
+[33.697s] [ 71%] [32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/encoder_ticks__type_support.c.o[0m
+[34.093s] [ 73%] [32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/proximity__type_support.c.o[0m
+[34.096s] [ 75%] [32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/motor_power__type_support.c.o[0m
+[34.381s] [ 76%] [32m[1mLinking C shared library libmini_burro_msgs__rosidl_typesupport_introspection_c.so[0m
+[34.561s] [ 76%] Built target mini_burro_msgs__rosidl_typesupport_introspection_c
+[35.224s] [ 78%] [32m[1mLinking CXX shared library libmini_burro_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[35.619s] [ 78%] Built target mini_burro_msgs__rosidl_typesupport_fastrtps_c
+[35.714s] [ 78%] Built target mini_burro_msgs
+[35.810s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[39.258s] [ 80%] Built target mini_burro_msgs__py
+[39.360s] [ 82%] [32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_py.dir/rosidl_generator_py/mini_burro_msgs/msg/_imu_counts_s.c.o[0m
+[39.362s] [ 83%] [32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_py.dir/rosidl_generator_py/mini_burro_msgs/msg/_encoder_ticks_s.c.o[0m
+[39.367s] [ 85%] [32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_py.dir/rosidl_generator_py/mini_burro_msgs/msg/_proximity_s.c.o[0m
+[39.370s] [ 87%] [32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_py.dir/rosidl_generator_py/mini_burro_msgs/msg/_motor_power_s.c.o[0m
+[40.221s] [ 89%] [32m[1mLinking C shared library rosidl_generator_py/mini_burro_msgs/libmini_burro_msgs__rosidl_generator_py.so[0m
+[40.453s] [ 89%] Built target mini_burro_msgs__rosidl_generator_py
+[40.558s] [ 91%] [32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[40.565s] [ 92%] [32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[40.566s] [ 94%] [32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[41.297s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so[0m
+[41.348s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so[0m
+[41.406s] [100%] [32m[1mLinking C shared library rosidl_generator_py/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so[0m
+[41.585s] [100%] Built target mini_burro_msgs__rosidl_typesupport_c__pyext
+[41.628s] [100%] Built target mini_burro_msgs__rosidl_typesupport_introspection_c__pyext
+[41.680s] [100%] Built target mini_burro_msgs__rosidl_typesupport_fastrtps_c__pyext
+[41.742s] Invoked command in '/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs -- -j4 -l4
+[41.790s] Invoking command in '/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs
+[41.823s] -- Install configuration: ""
+[41.825s] -- Execute custom install script
+[41.833s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/ament_index/resource_index/rosidl_interfaces/mini_burro_msgs
+[41.876s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__functions.h
+[41.912s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__struct.h
+[41.947s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__type_support.h
+[41.984s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__functions.h
+[42.018s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__struct.h
+[42.055s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__type_support.h
+[42.091s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__functions.h
+[42.128s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__struct.h
+[42.168s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__type_support.h
+[42.203s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__functions.h
+[42.239s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__struct.h
+[42.275s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__type_support.h
+[42.313s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/encoder_ticks.h
+[42.348s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/imu_counts.h
+[42.382s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/motor_power.h
+[42.417s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/proximity.h
+[42.452s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/rosidl_generator_c__visibility_control.h
+[42.488s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/library_path.sh
+[42.524s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/library_path.dsv
+[42.562s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__rosidl_typesupport_fastrtps_c.h
+[42.597s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__rosidl_typesupport_fastrtps_c.h
+[42.634s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__rosidl_typesupport_fastrtps_c.h
+[42.673s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__rosidl_typesupport_fastrtps_c.h
+[42.708s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[42.745s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__rosidl_typesupport_introspection_c.h
+[42.781s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__rosidl_typesupport_introspection_c.h
+[42.816s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__rosidl_typesupport_introspection_c.h
+[42.854s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__rosidl_typesupport_introspection_c.h
+[42.890s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[42.928s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__builder.hpp
+[42.965s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__struct.hpp
+[43.001s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__traits.hpp
+[43.036s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__type_support.hpp
+[43.073s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__builder.hpp
+[43.111s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__struct.hpp
+[43.146s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__traits.hpp
+[43.182s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__type_support.hpp
+[43.221s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__builder.hpp
+[43.256s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__struct.hpp
+[43.291s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__traits.hpp
+[43.327s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__type_support.hpp
+[43.363s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__builder.hpp
+[43.397s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__struct.hpp
+[43.433s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__traits.hpp
+[43.471s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__type_support.hpp
+[43.506s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/encoder_ticks.hpp
+[43.541s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/imu_counts.hpp
+[43.576s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/motor_power.hpp
+[43.611s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/proximity.hpp
+[43.646s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[43.686s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__rosidl_typesupport_fastrtps_cpp.hpp
+[43.724s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__rosidl_typesupport_fastrtps_cpp.hpp
+[43.760s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__rosidl_typesupport_fastrtps_cpp.hpp
+[43.795s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__rosidl_typesupport_fastrtps_cpp.hpp
+[43.830s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[43.867s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__rosidl_typesupport_introspection_cpp.hpp
+[43.903s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__rosidl_typesupport_introspection_cpp.hpp
+[43.939s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__rosidl_typesupport_introspection_cpp.hpp
+[43.975s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__rosidl_typesupport_introspection_cpp.hpp
+[44.011s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/pythonpath.sh
+[44.047s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/pythonpath.dsv
+[44.085s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs-0.1.0-py3.10.egg-info/PKG-INFO
+[44.121s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs-0.1.0-py3.10.egg-info/SOURCES.txt
+[44.157s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs-0.1.0-py3.10.egg-info/dependency_links.txt
+[44.191s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs-0.1.0-py3.10.egg-info/top_level.txt
+[44.235s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/__init__.py
+[44.271s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_c.c
+[44.306s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[44.342s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[44.377s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/libmini_burro_msgs__rosidl_generator_py.so
+[44.412s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[44.449s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[44.484s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[44.521s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/__init__.py
+[44.557s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_encoder_ticks.py
+[44.593s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_encoder_ticks_s.c
+[44.630s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_imu_counts.py
+[44.666s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_imu_counts_s.c
+[44.707s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_motor_power.py
+[44.746s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_motor_power_s.c
+[44.780s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_proximity.py
+[44.816s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_proximity_s.c
+[44.853s] -- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[44.855s] -- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[44.857s] -- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[44.861s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/rust/Cargo.toml
+[44.895s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/rust/build.rs
+[44.930s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/rust/src/lib.rs
+[44.989s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/rust/src/msg.rs
+[45.030s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/rust/src/msg/rmw.rs
+[45.066s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/ImuCounts.idl
+[45.105s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/EncoderTicks.idl
+[45.140s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/Proximity.idl
+[45.176s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/MotorPower.idl
+[45.212s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/ImuCounts.msg
+[45.250s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/EncoderTicks.msg
+[45.285s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/Proximity.msg
+[45.320s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/MotorPower.msg
+[45.357s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/ament_index/resource_index/package_run_dependencies/mini_burro_msgs
+[45.394s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/ament_index/resource_index/parent_prefix_path/mini_burro_msgs
+[45.430s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/ament_prefix_path.sh
+[45.466s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/ament_prefix_path.dsv
+[45.501s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/path.sh
+[45.537s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/path.dsv
+[45.573s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/local_setup.bash
+[45.608s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/local_setup.sh
+[45.652s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/local_setup.zsh
+[45.691s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/local_setup.dsv
+[45.733s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/package.dsv
+[45.768s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/ament_index/resource_index/packages/mini_burro_msgs
+[45.803s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/rosidl_cmake-extras.cmake
+[45.839s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[45.875s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[45.911s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[45.946s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[45.982s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[46.016s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[46.052s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[46.088s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgsConfig.cmake
+[46.124s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgsConfig-version.cmake
+[46.160s] -- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/package.xml
+[46.198s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_generator_c.so
+[46.202s] -- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_generator_c.so" to ""
+[46.203s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_fastrtps_c.so
+[46.207s] -- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[46.208s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_introspection_c.so
+[46.212s] -- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_introspection_c.so" to ""
+[46.214s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_c.so
+[46.219s] -- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_c.so" to ""
+[46.220s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_fastrtps_cpp.so
+[46.226s] -- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[46.228s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_introspection_cpp.so
+[46.232s] -- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[46.233s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_cpp.so
+[46.236s] -- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_cpp.so" to ""
+[46.438s] Listing '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs'...
+[46.439s] Compiling '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/__init__.py'...
+[46.440s] Listing '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg'...
+[46.442s] Compiling '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/__init__.py'...
+[46.443s] Compiling '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_encoder_ticks.py'...
+[46.444s] Compiling '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_imu_counts.py'...
+[46.445s] Compiling '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_motor_power.py'...
+[46.447s] Compiling '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_proximity.py'...
+[46.466s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_generator_py.so
+[46.469s] -- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_generator_py.so" to ""
+[46.470s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_generator_cExport.cmake
+[46.472s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_generator_cExport-noconfig.cmake
+[46.474s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[46.476s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[46.478s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_introspection_cExport.cmake
+[46.480s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[46.482s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_cExport.cmake
+[46.484s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[46.486s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_generator_cppExport.cmake
+[46.487s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[46.489s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[46.491s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[46.493s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[46.495s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_cppExport.cmake
+[46.497s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[46.499s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_generator_pyExport.cmake
+[46.501s] -- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_generator_pyExport-noconfig.cmake
+[46.511s] Invoked command in '/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs

@@ -1,0 +1,4 @@
+[console_scripts]
+keyboard = mini_burro_bridge.keyboard:main
+serial_bridge = mini_burro_bridge.bridge:main
+

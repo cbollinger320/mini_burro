@@ -1,0 +1,4 @@
+/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs:msg/ImuCounts.idl
+/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs:msg/EncoderTicks.idl
+/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs:msg/Proximity.idl
+/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs:msg/MotorPower.idl

@@ -1,0 +1,1 @@
+/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_introspection_c.c

@@ -1,0 +1,1 @@
+/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/ament_cmake_core/mini_burro_msgsConfig.cmake

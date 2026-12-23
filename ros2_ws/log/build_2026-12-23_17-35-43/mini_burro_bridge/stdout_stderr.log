@@ -1,0 +1,23 @@
+running develop
+running egg_info
+creating mini_burro_bridge.egg-info
+writing mini_burro_bridge.egg-info/PKG-INFO
+writing dependency_links to mini_burro_bridge.egg-info/dependency_links.txt
+writing entry points to mini_burro_bridge.egg-info/entry_points.txt
+writing requirements to mini_burro_bridge.egg-info/requires.txt
+writing top-level names to mini_burro_bridge.egg-info/top_level.txt
+writing manifest file 'mini_burro_bridge.egg-info/SOURCES.txt'
+reading manifest file 'mini_burro_bridge.egg-info/SOURCES.txt'
+writing manifest file 'mini_burro_bridge.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/python3.10/site-packages/mini-burro-bridge.egg-link (link to .)
+Installing keyboard script to /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/mini_burro_bridge
+Installing serial_bridge script to /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/mini_burro_bridge
+
+Installed /home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge
+running symlink_data
+creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/share/ament_index
+creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/share/ament_index/resource_index
+creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/share/ament_index/resource_index/packages
+symbolically linking /home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge/resource/mini_burro_bridge -> /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/share/ament_index/resource_index/packages
+symbolically linking /home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge/package.xml -> /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/share/mini_burro_bridge

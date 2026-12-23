@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-4948e24b2cb95921784c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "mini_burro_msgs__py",
+					"jsonFile" : "directory-mini_burro_msgs__py-7fad131347b859dbccd8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/mini_burro_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "mini_burro_msgs__rs",
+					"jsonFile" : "directory-mini_burro_msgs__rs-b7d50bd06e186512691d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/mini_burro_msgs__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "mini_burro_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_mini_burro_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_mini_burro_msgs_egg-7e1088ba5e8cf21aa216.json",
+					"name" : "ament_cmake_python_build_mini_burro_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_mini_burro_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_mini_burro_msgs-abccc89056282a6d86cb.json",
+					"name" : "ament_cmake_python_symlink_mini_burro_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mini_burro_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mini_burro_msgs-a1fb3e007263d407a14d.json",
+					"name" : "mini_burro_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mini_burro_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mini_burro_msgs__cpp-b11b2e5aaef2abc5c38a.json",
+					"name" : "mini_burro_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "mini_burro_msgs__py::@b3317b71244e4d90fc78",
+					"jsonFile" : "target-mini_burro_msgs__py-f514819a227ed1fabcd7.json",
+					"name" : "mini_burro_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mini_burro_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mini_burro_msgs__rosidl_generator_c-d6eea8dcb701bba95557.json",
+					"name" : "mini_burro_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mini_burro_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mini_burro_msgs__rosidl_generator_py-e2205e1c084844ba9197.json",
+					"name" : "mini_burro_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mini_burro_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mini_burro_msgs__rosidl_typesupport_c-04ae9c416ffed274b8d2.json",
+					"name" : "mini_burro_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mini_burro_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mini_burro_msgs__rosidl_typesupport_c__pyext-b5e6306f30273ff4a86e.json",
+					"name" : "mini_burro_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mini_burro_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mini_burro_msgs__rosidl_typesupport_cpp-abcab9f26ea187674a31.json",
+					"name" : "mini_burro_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mini_burro_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mini_burro_msgs__rosidl_typesupport_fastrtps_c-94aa946d9cb4c86a863b.json",
+					"name" : "mini_burro_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mini_burro_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mini_burro_msgs__rosidl_typesupport_fastrtps_c__pyext-24c5b4d7f92ba329dc14.json",
+					"name" : "mini_burro_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mini_burro_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mini_burro_msgs__rosidl_typesupport_fastrtps_cpp-f8cb814649c71ec75165.json",
+					"name" : "mini_burro_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mini_burro_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mini_burro_msgs__rosidl_typesupport_introspection_c-d44fbe4ade1017f0fa73.json",
+					"name" : "mini_burro_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mini_burro_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mini_burro_msgs__rosidl_typesupport_introspection_c__pyext-0b7656fa82e4428ddeae.json",
+					"name" : "mini_burro_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mini_burro_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mini_burro_msgs__rosidl_typesupport_introspection_cpp-b2a419bb7927c3ce63f0.json",
+					"name" : "mini_burro_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "mini_burro_msgs__rs::@225a23def9fcbe62f1e0",
+					"jsonFile" : "target-mini_burro_msgs__rs-e16c9e89865b74d33ec1.json",
+					"name" : "mini_burro_msgs__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mini_burro_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mini_burro_msgs_uninstall-b0c408624b28c82414cc.json",
+					"name" : "mini_burro_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-01deba024c8890868617.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs",
+		"source" : "/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

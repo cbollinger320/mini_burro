@@ -1,0 +1,9 @@
+{
+  "package_name": "mini_burro_msgs",
+  "non_idl_tuples": [
+    "/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs:msg/ImuCounts.msg",
+    "/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs:msg/EncoderTicks.msg",
+    "/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs:msg/Proximity.msg",
+    "/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs:msg/MotorPower.msg"
+  ]
+}

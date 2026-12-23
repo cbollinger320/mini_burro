@@ -1,0 +1,12 @@
+<package format="3">
+  <name>mini_burro_bridge</name>
+  <version>0.1.0</version>
+  <description>Mini-Burro Zumo 32U4 serial integration</description>
+  <maintainer email="maintainer@example.com">Mini-Burro</maintainer>
+  <license>Proprietary</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>mini_burro_msgs</exec_depend>
+  <exec_depend>python3-serial</exec_depend>
+  <test_depend>python3-pytest</test_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

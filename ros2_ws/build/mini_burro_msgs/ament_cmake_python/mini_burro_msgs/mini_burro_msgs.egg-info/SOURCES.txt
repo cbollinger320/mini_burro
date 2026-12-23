@@ -1,0 +1,6 @@
+setup.py
+mini_burro_msgs/__init__.py
+mini_burro_msgs.egg-info/PKG-INFO
+mini_burro_msgs.egg-info/SOURCES.txt
+mini_burro_msgs.egg-info/dependency_links.txt
+mini_burro_msgs.egg-info/top_level.txt

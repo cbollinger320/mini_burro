@@ -1,0 +1,25 @@
+[5.492s] Invoking command in '/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge': AMENT_PREFIX_PATH=/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs LD_LIBRARY_PATH=/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/python3.10/site-packages:/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge/build --no-deps symlink_data
+[6.812s] running develop
+[7.557s] running egg_info
+[7.558s] creating mini_burro_bridge.egg-info
+[7.558s] writing mini_burro_bridge.egg-info/PKG-INFO
+[7.559s] writing dependency_links to mini_burro_bridge.egg-info/dependency_links.txt
+[7.560s] writing entry points to mini_burro_bridge.egg-info/entry_points.txt
+[7.561s] writing requirements to mini_burro_bridge.egg-info/requires.txt
+[7.561s] writing top-level names to mini_burro_bridge.egg-info/top_level.txt
+[7.562s] writing manifest file 'mini_burro_bridge.egg-info/SOURCES.txt'
+[7.569s] reading manifest file 'mini_burro_bridge.egg-info/SOURCES.txt'
+[7.572s] writing manifest file 'mini_burro_bridge.egg-info/SOURCES.txt'
+[7.578s] running build_ext
+[7.579s] Creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/python3.10/site-packages/mini-burro-bridge.egg-link (link to .)
+[7.584s] Installing keyboard script to /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/mini_burro_bridge
+[7.585s] Installing serial_bridge script to /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/mini_burro_bridge
+[7.586s] 
+[7.587s] Installed /home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge
+[7.588s] running symlink_data
+[7.588s] creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/share/ament_index
+[7.589s] creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/share/ament_index/resource_index
+[7.590s] creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/share/ament_index/resource_index/packages
+[7.592s] symbolically linking /home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge/resource/mini_burro_bridge -> /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/share/ament_index/resource_index/packages
+[7.593s] symbolically linking /home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge/package.xml -> /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/share/mini_burro_bridge
+[7.733s] Invoked command in '/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge' returned '0': AMENT_PREFIX_PATH=/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs LD_LIBRARY_PATH=/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/python3.10/site-packages:/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge/build --no-deps symlink_data

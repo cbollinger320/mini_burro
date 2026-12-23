@@ -1,0 +1,73 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target"
+		],
+		"files" : 
+		[
+			"/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/mini_burro_msgs__rs/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 32,
+				"parent" : 0
+			}
+		]
+	},
+	"id" : "mini_burro_msgs__rs::@225a23def9fcbe62f1e0",
+	"name" : "mini_burro_msgs__rs",
+	"paths" : 
+	{
+		"build" : "mini_burro_msgs__rs",
+		"source" : "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/mini_burro_msgs__rs"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/mini_burro_msgs__rs/CMakeFiles/mini_burro_msgs__rs",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/mini_burro_msgs__rs/CMakeFiles/mini_burro_msgs__rs.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_rs/mini_burro_msgs/rust/src/lib.rs.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

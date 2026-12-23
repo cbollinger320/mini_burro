@@ -1,0 +1,1 @@
+/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_typesupport_fastrtps_cpp/mini_burro_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h

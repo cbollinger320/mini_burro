@@ -1,0 +1,25 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/encoder_ticks__type_support.c.o"
+  "CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/encoder_ticks__type_support.c.o.d"
+  "CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/imu_counts__type_support.c.o"
+  "CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/imu_counts__type_support.c.o.d"
+  "CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/motor_power__type_support.c.o"
+  "CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/motor_power__type_support.c.o.d"
+  "CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/proximity__type_support.c.o"
+  "CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/proximity__type_support.c.o.d"
+  "libmini_burro_msgs__rosidl_typesupport_introspection_c.pdb"
+  "libmini_burro_msgs__rosidl_typesupport_introspection_c.so"
+  "rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/encoder_ticks__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/encoder_ticks__type_support.c"
+  "rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/imu_counts__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/imu_counts__type_support.c"
+  "rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/motor_power__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/motor_power__type_support.c"
+  "rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/proximity__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/proximity__type_support.c"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

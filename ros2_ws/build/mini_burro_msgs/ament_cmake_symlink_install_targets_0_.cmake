@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_py/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so" "TARGETS" "mini_burro_msgs__rosidl_typesupport_fastrtps_c__pyext" "DESTINATION" "local/lib/python3.10/dist-packages/mini_burro_msgs")

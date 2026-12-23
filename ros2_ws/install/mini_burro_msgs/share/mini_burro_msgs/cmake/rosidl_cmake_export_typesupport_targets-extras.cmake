@@ -1,0 +1,1 @@
+/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
