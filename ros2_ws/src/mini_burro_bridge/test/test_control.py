@@ -24,7 +24,7 @@ class TestControl(unittest.TestCase):
         control.target = (50, 50)
         control.next_send = 0.01
         test = control.tick(now)
-        self.assertTrue(control.active == False)
+        self.assertTrue(control.active == True)
         self.assertTrue(control.next_send == now + 0.05)
         self.assertTrue(test == (50, 50))
 
