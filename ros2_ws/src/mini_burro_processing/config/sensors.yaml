@@ -1,0 +1,22 @@
+sensor_node:
+  ros__parameters:
+    # Starting estimates only. Measure on your actual tracks and surface.
+    track_separation_m: 0.085
+    effective_diameter_m: 0.039
+    max_track_speed_mps: 1.0
+    gear_ratio: 100.37
+    motor_cpr: 12
+    max_gap_us: 200000
+    # Zumo32U4IMU enableDefault(), verify on the installed board.
+    accel_mg_per_count: 0.061
+    gyro_mdps_per_count: 8.75
+    accel_bias_counts: [0.0, 0.0, 0.0]
+    gyro_bias_counts: [0.0, 0.0, 0.0]
+    brightness_levels: 6
+    # Example variances only, in squared SI units. Calibrate before fusion.
+    # x, y, z, roll, pitch, yaw
+    pose_variances: [0.04, 0.04, 1000000.0, 1000000.0, 1000000.0, 0.09]
+    twist_variances: [0.01, 1000000.0, 1000000.0, 1000000.0, 1000000.0, 0.04]
+    # Zero matrices tell IMU consumers that variance is unknown.
+    accel_variances: [0.0, 0.0, 0.0]
+    gyro_variances: [0.0, 0.0, 0.0]
