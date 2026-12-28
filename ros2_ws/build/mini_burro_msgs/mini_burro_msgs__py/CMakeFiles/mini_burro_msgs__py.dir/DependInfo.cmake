@@ -23,6 +23,8 @@ set(CMAKE_MULTIPLE_OUTPUT_PAIRS
   "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_py/mini_burro_msgs/msg/_motor_power_s.c" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c"
   "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_py/mini_burro_msgs/msg/_proximity.py" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c"
   "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_py/mini_burro_msgs/msg/_proximity_s.c" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c"
+  "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_py/mini_burro_msgs/msg/_proximity_strength.py" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c"
+  "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_py/mini_burro_msgs/msg/_proximity_strength_s.c" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c"
   )
 
 

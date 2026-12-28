@@ -86,6 +86,7 @@ rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h: rosidl_adapter/mini_burro_m
 rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h: rosidl_adapter/mini_burro_msgs/msg/EncoderTicks.idl
 rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h: rosidl_adapter/mini_burro_msgs/msg/Proximity.idl
 rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h: rosidl_adapter/mini_burro_msgs/msg/MotorPower.idl
+rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h: rosidl_adapter/mini_burro_msgs/msg/ProximityStrength.idl
 rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h: /opt/ros/humble/share/std_msgs/msg/Bool.idl
 rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h: /opt/ros/humble/share/std_msgs/msg/Byte.idl
 rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h: /opt/ros/humble/share/std_msgs/msg/ByteMultiArray.idl
@@ -166,6 +167,18 @@ rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__struct.h: rosidl_gene
 rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__type_support.h: rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__type_support.h
 
+rosidl_generator_c/mini_burro_msgs/msg/proximity_strength.h: rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/mini_burro_msgs/msg/proximity_strength.h
+
+rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.h: rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.h
+
+rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__struct.h: rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__struct.h
+
+rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__type_support.h: rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__type_support.h
+
 rosidl_generator_c/mini_burro_msgs/msg/detail/imu_counts__functions.c: rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/mini_burro_msgs/msg/detail/imu_counts__functions.c
 
@@ -177,6 +190,9 @@ rosidl_generator_c/mini_burro_msgs/msg/detail/proximity__functions.c: rosidl_gen
 
 rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__functions.c: rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__functions.c
+
+rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c: rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c
 
 CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/imu_counts__functions.c.o: CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/flags.make
 CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/imu_counts__functions.c.o: rosidl_generator_c/mini_burro_msgs/msg/detail/imu_counts__functions.c
@@ -234,12 +250,27 @@ CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__functions.c.s"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__functions.c -o CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__functions.c.s
 
+CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.o: CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/flags.make
+CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.o: rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c
+CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.o: CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.o -MF CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.o.d -o CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.o -c /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c
+
+CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c > CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.i
+
+CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c -o CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.s
+
 # Object files for target mini_burro_msgs__rosidl_generator_c
 mini_burro_msgs__rosidl_generator_c_OBJECTS = \
 "CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/imu_counts__functions.c.o" \
 "CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/encoder_ticks__functions.c.o" \
 "CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity__functions.c.o" \
-"CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__functions.c.o"
+"CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__functions.c.o" \
+"CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.o"
 
 # External object files for target mini_burro_msgs__rosidl_generator_c
 mini_burro_msgs__rosidl_generator_c_EXTERNAL_OBJECTS =
@@ -248,13 +279,14 @@ libmini_burro_msgs__rosidl_generator_c.so: CMakeFiles/mini_burro_msgs__rosidl_ge
 libmini_burro_msgs__rosidl_generator_c.so: CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/encoder_ticks__functions.c.o
 libmini_burro_msgs__rosidl_generator_c.so: CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity__functions.c.o
 libmini_burro_msgs__rosidl_generator_c.so: CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__functions.c.o
+libmini_burro_msgs__rosidl_generator_c.so: CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.o
 libmini_burro_msgs__rosidl_generator_c.so: CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/build.make
 libmini_burro_msgs__rosidl_generator_c.so: /opt/ros/humble/lib/libstd_msgs__rosidl_generator_c.so
 libmini_burro_msgs__rosidl_generator_c.so: /opt/ros/humble/lib/libbuiltin_interfaces__rosidl_generator_c.so
 libmini_burro_msgs__rosidl_generator_c.so: /opt/ros/humble/lib/librosidl_runtime_c.so
 libmini_burro_msgs__rosidl_generator_c.so: /opt/ros/humble/lib/librcutils.so
 libmini_burro_msgs__rosidl_generator_c.so: CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking C shared library libmini_burro_msgs__rosidl_generator_c.so"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking C shared library libmini_burro_msgs__rosidl_generator_c.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -281,10 +313,15 @@ CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/depend: rosidl_generator_c/mi
 CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/depend: rosidl_generator_c/mini_burro_msgs/msg/detail/proximity__functions.h
 CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/depend: rosidl_generator_c/mini_burro_msgs/msg/detail/proximity__struct.h
 CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/depend: rosidl_generator_c/mini_burro_msgs/msg/detail/proximity__type_support.h
+CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/depend: rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c
+CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/depend: rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.h
+CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/depend: rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__struct.h
+CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/depend: rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__type_support.h
 CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/depend: rosidl_generator_c/mini_burro_msgs/msg/encoder_ticks.h
 CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/depend: rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h
 CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/depend: rosidl_generator_c/mini_burro_msgs/msg/motor_power.h
 CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/depend: rosidl_generator_c/mini_burro_msgs/msg/proximity.h
+CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/depend: rosidl_generator_c/mini_burro_msgs/msg/proximity_strength.h
 	cd /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs /home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/depend
 

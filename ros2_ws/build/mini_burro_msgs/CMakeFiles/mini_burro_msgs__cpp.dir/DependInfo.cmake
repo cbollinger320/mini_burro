@@ -28,9 +28,14 @@ set(CMAKE_MULTIPLE_OUTPUT_PAIRS
   "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity__struct.hpp" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp"
   "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity__traits.hpp" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp"
   "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity__type_support.hpp" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp"
+  "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__builder.hpp" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp"
+  "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__struct.hpp" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp"
+  "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__traits.hpp" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp"
+  "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__type_support.hpp" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp"
   "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/encoder_ticks.hpp" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp"
   "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/motor_power.hpp" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp"
   "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/proximity.hpp" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp"
+  "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/proximity_strength.hpp" "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp"
   )
 
 

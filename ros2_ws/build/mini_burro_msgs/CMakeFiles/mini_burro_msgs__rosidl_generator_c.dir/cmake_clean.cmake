@@ -7,6 +7,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__functions.c.o.d"
   "CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity__functions.c.o"
   "CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity__functions.c.o.d"
+  "CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.o"
+  "CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.o.d"
   "libmini_burro_msgs__rosidl_generator_c.pdb"
   "libmini_burro_msgs__rosidl_generator_c.so"
   "rosidl_generator_c/mini_burro_msgs/msg/detail/encoder_ticks__functions.c"
@@ -25,10 +27,15 @@ file(REMOVE_RECURSE
   "rosidl_generator_c/mini_burro_msgs/msg/detail/proximity__functions.h"
   "rosidl_generator_c/mini_burro_msgs/msg/detail/proximity__struct.h"
   "rosidl_generator_c/mini_burro_msgs/msg/detail/proximity__type_support.h"
+  "rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c"
+  "rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.h"
+  "rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__struct.h"
+  "rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__type_support.h"
   "rosidl_generator_c/mini_burro_msgs/msg/encoder_ticks.h"
   "rosidl_generator_c/mini_burro_msgs/msg/imu_counts.h"
   "rosidl_generator_c/mini_burro_msgs/msg/motor_power.h"
   "rosidl_generator_c/mini_burro_msgs/msg/proximity.h"
+  "rosidl_generator_c/mini_burro_msgs/msg/proximity_strength.h"
 )
 
 # Per-language clean rules from dependency scanning.

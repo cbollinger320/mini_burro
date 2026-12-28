@@ -79,6 +79,7 @@ rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp: rosidl_ad
 rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp: rosidl_adapter/mini_burro_msgs/msg/EncoderTicks.idl
 rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp: rosidl_adapter/mini_burro_msgs/msg/Proximity.idl
 rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp: rosidl_adapter/mini_burro_msgs/msg/MotorPower.idl
+rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp: rosidl_adapter/mini_burro_msgs/msg/ProximityStrength.idl
 rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp: /opt/ros/humble/share/std_msgs/msg/Bool.idl
 rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp: /opt/ros/humble/share/std_msgs/msg/Byte.idl
 rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp: /opt/ros/humble/share/std_msgs/msg/ByteMultiArray.idl
@@ -122,6 +123,9 @@ rosidl_typesupport_c/mini_burro_msgs/msg/proximity__type_support.cpp: rosidl_typ
 
 rosidl_typesupport_c/mini_burro_msgs/msg/motor_power__type_support.cpp: rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_c/mini_burro_msgs/msg/motor_power__type_support.cpp
+
+rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp: rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp
 
 CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp.o: CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/flags.make
 CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp.o: rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp
@@ -179,12 +183,27 @@ CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_b
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/motor_power__type_support.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_typesupport_c/mini_burro_msgs/msg/motor_power__type_support.cpp -o CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/motor_power__type_support.cpp.s
 
+CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.o: CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/flags.make
+CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.o: rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp
+CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.o: CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.o -MF CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.o.d -o CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.o -c /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp
+
+CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp > CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.i
+
+CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp -o CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.s
+
 # Object files for target mini_burro_msgs__rosidl_typesupport_c
 mini_burro_msgs__rosidl_typesupport_c_OBJECTS = \
 "CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp.o" \
 "CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/encoder_ticks__type_support.cpp.o" \
 "CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity__type_support.cpp.o" \
-"CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/motor_power__type_support.cpp.o"
+"CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/motor_power__type_support.cpp.o" \
+"CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.o"
 
 # External object files for target mini_burro_msgs__rosidl_typesupport_c
 mini_burro_msgs__rosidl_typesupport_c_EXTERNAL_OBJECTS =
@@ -193,6 +212,7 @@ libmini_burro_msgs__rosidl_typesupport_c.so: CMakeFiles/mini_burro_msgs__rosidl_
 libmini_burro_msgs__rosidl_typesupport_c.so: CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/encoder_ticks__type_support.cpp.o
 libmini_burro_msgs__rosidl_typesupport_c.so: CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity__type_support.cpp.o
 libmini_burro_msgs__rosidl_typesupport_c.so: CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/motor_power__type_support.cpp.o
+libmini_burro_msgs__rosidl_typesupport_c.so: CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.o
 libmini_burro_msgs__rosidl_typesupport_c.so: CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/build.make
 libmini_burro_msgs__rosidl_typesupport_c.so: libmini_burro_msgs__rosidl_generator_c.so
 libmini_burro_msgs__rosidl_typesupport_c.so: /opt/ros/humble/lib/libstd_msgs__rosidl_typesupport_c.so
@@ -203,7 +223,7 @@ libmini_burro_msgs__rosidl_typesupport_c.so: /opt/ros/humble/lib/libbuiltin_inte
 libmini_burro_msgs__rosidl_typesupport_c.so: /opt/ros/humble/lib/librosidl_runtime_c.so
 libmini_burro_msgs__rosidl_typesupport_c.so: /opt/ros/humble/lib/librcutils.so
 libmini_burro_msgs__rosidl_typesupport_c.so: CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX shared library libmini_burro_msgs__rosidl_typesupport_c.so"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking CXX shared library libmini_burro_msgs__rosidl_typesupport_c.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -218,6 +238,7 @@ CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/depend: rosidl_typesupport_
 CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/depend: rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp
 CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/depend: rosidl_typesupport_c/mini_burro_msgs/msg/motor_power__type_support.cpp
 CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/depend: rosidl_typesupport_c/mini_burro_msgs/msg/proximity__type_support.cpp
+CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/depend: rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp
 	cd /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs /home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/depend
 

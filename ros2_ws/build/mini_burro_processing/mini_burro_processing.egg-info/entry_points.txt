@@ -1,0 +1,3 @@
+[console_scripts]
+sensor_node = mini_burro_processing.sensor_node:main
+

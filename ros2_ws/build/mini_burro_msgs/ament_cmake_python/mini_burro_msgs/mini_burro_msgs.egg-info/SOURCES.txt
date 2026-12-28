@@ -4,3 +4,8 @@ mini_burro_msgs.egg-info/PKG-INFO
 mini_burro_msgs.egg-info/SOURCES.txt
 mini_burro_msgs.egg-info/dependency_links.txt
 mini_burro_msgs.egg-info/top_level.txt
+mini_burro_msgs/msg/__init__.py
+mini_burro_msgs/msg/_encoder_ticks.py
+mini_burro_msgs/msg/_imu_counts.py
+mini_burro_msgs/msg/_motor_power.py
+mini_burro_msgs/msg/_proximity.py

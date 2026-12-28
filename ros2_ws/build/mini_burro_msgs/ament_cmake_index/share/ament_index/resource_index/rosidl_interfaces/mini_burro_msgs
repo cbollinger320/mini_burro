@@ -6,3 +6,5 @@ msg/MotorPower.idl
 msg/MotorPower.msg
 msg/Proximity.idl
 msg/Proximity.msg
+msg/ProximityStrength.idl
+msg/ProximityStrength.msg

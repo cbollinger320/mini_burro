@@ -7,6 +7,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/motor_power__type_support.cpp.o.d"
   "CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/proximity__type_support.cpp.o"
   "CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/proximity__type_support.cpp.o.d"
+  "CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/proximity_strength__type_support.cpp.o"
+  "CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/proximity_strength__type_support.cpp.o.d"
   "libmini_burro_msgs__rosidl_typesupport_introspection_cpp.pdb"
   "libmini_burro_msgs__rosidl_typesupport_introspection_cpp.so"
   "rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/encoder_ticks__rosidl_typesupport_introspection_cpp.hpp"
@@ -17,6 +19,8 @@ file(REMOVE_RECURSE
   "rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/motor_power__type_support.cpp"
   "rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/proximity__rosidl_typesupport_introspection_cpp.hpp"
   "rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/proximity__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/proximity_strength__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/proximity_strength__type_support.cpp"
 )
 
 # Per-language clean rules from dependency scanning.

@@ -217,4 +217,7 @@ CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_gene
  /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity__functions.h \
  /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__type_support.h \
  /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__struct.h \
- /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__functions.h
+ /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__functions.h \
+ /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__type_support.h \
+ /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__struct.h \
+ /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.h

@@ -1,0 +1,116 @@
+[1.185s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'test', '--packages-select', 'mini_burro_processing']
+[1.185s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='test', build_base='build', install_base='install', merge_install=False, test_result_base=None, retest_until_fail=0, retest_until_pass=0, abort_on_error=False, return_code_on_test_failure=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['mini_burro_processing'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], ctest_args=None, python_testing=None, pytest_args=None, pytest_with_coverage=False, unittest_args=None, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffff8a379fc0>, verb_extension=<colcon_core.verb.test.TestVerb object at 0xffff8a47aa10>, main=<bound method TestVerb.main of <colcon_core.verb.test.TestVerb object at 0xffff8a47aa10>>, mixin_verb=('test',))
+[2.069s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[2.070s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[2.070s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[2.070s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[2.070s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[2.071s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[2.071s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/coltin/mini_burro/ros2_ws'
+[2.072s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[2.072s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[2.073s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[2.073s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[2.073s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[2.073s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[2.074s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[2.074s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[2.074s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[2.145s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[2.145s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[2.145s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[2.145s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[2.146s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[2.146s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[2.147s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[2.147s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[2.148s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[2.149s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[2.149s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[2.150s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[2.150s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[2.150s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[2.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[2.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[2.152s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[2.152s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[2.152s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[2.152s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[2.152s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[2.153s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[2.153s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[2.153s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[2.153s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[2.154s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[2.154s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[2.154s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[2.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[2.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[2.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[2.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[2.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[2.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[2.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[2.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[2.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[2.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_bridge) by extensions ['ignore', 'ignore_ament_install']
+[2.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_bridge) by extension 'ignore'
+[2.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_bridge) by extension 'ignore_ament_install'
+[2.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_bridge) by extensions ['colcon_pkg']
+[2.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_bridge) by extension 'colcon_pkg'
+[2.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_bridge) by extensions ['colcon_meta']
+[2.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_bridge) by extension 'colcon_meta'
+[2.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_bridge) by extensions ['ros']
+[2.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_bridge) by extension 'ros'
+[2.173s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mini_burro_bridge' with type 'ros.ament_python' and name 'mini_burro_bridge'
+[2.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_msgs) by extensions ['ignore', 'ignore_ament_install']
+[2.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_msgs) by extension 'ignore'
+[2.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_msgs) by extension 'ignore_ament_install'
+[2.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_msgs) by extensions ['colcon_pkg']
+[2.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_msgs) by extension 'colcon_pkg'
+[2.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_msgs) by extensions ['colcon_meta']
+[2.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_msgs) by extension 'colcon_meta'
+[2.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_msgs) by extensions ['ros']
+[2.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_msgs) by extension 'ros'
+[2.178s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mini_burro_msgs' with type 'ros.ament_cmake' and name 'mini_burro_msgs'
+[2.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_processing) by extensions ['ignore', 'ignore_ament_install']
+[2.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_processing) by extension 'ignore'
+[2.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_processing) by extension 'ignore_ament_install'
+[2.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_processing) by extensions ['colcon_pkg']
+[2.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_processing) by extension 'colcon_pkg'
+[2.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_processing) by extensions ['colcon_meta']
+[2.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_processing) by extension 'colcon_meta'
+[2.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_processing) by extensions ['ros']
+[2.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/mini_burro_processing) by extension 'ros'
+[2.184s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mini_burro_processing' with type 'ros.ament_python' and name 'mini_burro_processing'
+[2.184s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[2.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[2.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[2.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[2.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.203s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'mini_burro_msgs' in 'src/mini_burro_msgs'
+[2.203s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'mini_burro_bridge' in 'src/mini_burro_bridge'
+[2.206s] Level 5:colcon.colcon_core.verb:set package 'mini_burro_processing' test argument 'ctest_args' from command line to 'None'
+[2.206s] Level 5:colcon.colcon_core.verb:set package 'mini_burro_processing' test argument 'python_testing' from command line to 'None'
+[2.206s] Level 5:colcon.colcon_core.verb:set package 'mini_burro_processing' test argument 'pytest_args' from command line to 'None'
+[2.206s] Level 5:colcon.colcon_core.verb:set package 'mini_burro_processing' test argument 'pytest_with_coverage' from command line to 'False'
+[2.206s] Level 5:colcon.colcon_core.verb:set package 'mini_burro_processing' test argument 'unittest_args' from command line to 'None'
+[2.206s] Level 5:colcon.colcon_core.verb:set package 'mini_burro_processing' test argument 'retest_until_pass' from command line to '0'
+[2.207s] Level 5:colcon.colcon_core.verb:set package 'mini_burro_processing' test argument 'retest_until_fail' from command line to '0'
+[2.207s] DEBUG:colcon.colcon_core.verb.test:Testing package 'mini_burro_processing' with the following arguments: {'build_base': '/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing', 'ctest_args': None, 'install_base': '/home/coltin/mini_burro/ros2_ws/install/mini_burro_processing', 'path': '/home/coltin/mini_burro/ros2_ws/src/mini_burro_processing', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[2.208s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.211s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.212s] INFO:colcon.colcon_ros.task.ament_python.test:Testing ROS package in '/home/coltin/mini_burro/ros2_ws/src/mini_burro_processing' with build type'ament_python'
+[2.213s] INFO:colcon.colcon_core.task.python.test:Testing Python package in '/home/coltin/mini_burro/ros2_ws/src/mini_burro_processing'
+[2.239s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.240s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.241s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.570s] Level 1:colcon.colcon_core.task.python.test:test() by extension 'pytest'
+[3.571s] Level 1:colcon.colcon_core.task.python.test:test.step() by extension 'pytest'
+[3.578s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/coltin/mini_burro/ros2_ws/src/mini_burro_processing': PYTEST_ADDOPTS=--tb=short --junit-xml=/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/pytest.xml --junit-prefix=mini_burro_processing -o cache_dir=/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/.pytest_cache PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 -m pytest
+[8.174s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[8.175s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/coltin/mini_burro/ros2_ws/src/mini_burro_processing' returned '0': PYTEST_ADDOPTS=--tb=short --junit-xml=/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/pytest.xml --junit-prefix=mini_burro_processing -o cache_dir=/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/.pytest_cache PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 -m pytest
+[8.176s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[8.176s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[8.177s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[8.179s] DEBUG:colcon.colcon_core.event_reactor:joined thread

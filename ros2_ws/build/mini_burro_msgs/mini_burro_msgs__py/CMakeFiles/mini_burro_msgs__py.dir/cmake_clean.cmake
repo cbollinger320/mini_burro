@@ -11,6 +11,8 @@ file(REMOVE_RECURSE
   "../rosidl_generator_py/mini_burro_msgs/msg/_motor_power_s.c"
   "../rosidl_generator_py/mini_burro_msgs/msg/_proximity.py"
   "../rosidl_generator_py/mini_burro_msgs/msg/_proximity_s.c"
+  "../rosidl_generator_py/mini_burro_msgs/msg/_proximity_strength.py"
+  "../rosidl_generator_py/mini_burro_msgs/msg/_proximity_strength_s.c"
   "CMakeFiles/mini_burro_msgs__py"
 )
 

@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+config/sensors.yaml
+mini_burro_processing/__init__.py
+mini_burro_processing/encoder_processor.py
+mini_burro_processing/imu_processor.py
+mini_burro_processing/proximity_processor.py
+mini_burro_processing/sensor_node.py
+mini_burro_processing.egg-info/PKG-INFO
+mini_burro_processing.egg-info/SOURCES.txt
+mini_burro_processing.egg-info/dependency_links.txt
+mini_burro_processing.egg-info/entry_points.txt
+mini_burro_processing.egg-info/requires.txt
+mini_burro_processing.egg-info/top_level.txt
+resource/mini_burro_processing

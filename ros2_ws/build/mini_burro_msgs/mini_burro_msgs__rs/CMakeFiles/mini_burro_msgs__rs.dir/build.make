@@ -89,6 +89,7 @@ rosidl_generator_rs/mini_burro_msgs/rust/src/lib.rs: rosidl_adapter/mini_burro_m
 rosidl_generator_rs/mini_burro_msgs/rust/src/lib.rs: rosidl_adapter/mini_burro_msgs/msg/EncoderTicks.idl
 rosidl_generator_rs/mini_burro_msgs/rust/src/lib.rs: rosidl_adapter/mini_burro_msgs/msg/Proximity.idl
 rosidl_generator_rs/mini_burro_msgs/rust/src/lib.rs: rosidl_adapter/mini_burro_msgs/msg/MotorPower.idl
+rosidl_generator_rs/mini_burro_msgs/rust/src/lib.rs: rosidl_adapter/mini_burro_msgs/msg/ProximityStrength.idl
 rosidl_generator_rs/mini_burro_msgs/rust/src/lib.rs: /opt/ros/humble/share/std_msgs/msg/Bool.idl
 rosidl_generator_rs/mini_burro_msgs/rust/src/lib.rs: /opt/ros/humble/share/std_msgs/msg/Byte.idl
 rosidl_generator_rs/mini_burro_msgs/rust/src/lib.rs: /opt/ros/humble/share/std_msgs/msg/ByteMultiArray.idl

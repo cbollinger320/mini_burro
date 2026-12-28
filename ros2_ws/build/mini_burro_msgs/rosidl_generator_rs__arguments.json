@@ -6,13 +6,15 @@
     "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs:msg/ImuCounts.idl",
     "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs:msg/EncoderTicks.idl",
     "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs:msg/Proximity.idl",
-    "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs:msg/MotorPower.idl"
+    "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs:msg/MotorPower.idl",
+    "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs:msg/ProximityStrength.idl"
   ],
   "ros_interface_files": [
     "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs/msg/ImuCounts.idl",
     "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs/msg/EncoderTicks.idl",
     "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs/msg/Proximity.idl",
-    "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs/msg/MotorPower.idl"
+    "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs/msg/MotorPower.idl",
+    "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs/msg/ProximityStrength.idl"
   ],
   "ros_interface_dependencies": [
     "std_msgs:/opt/ros/humble/share/std_msgs/msg/Bool.idl",
@@ -68,6 +70,7 @@
     "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs/msg/EncoderTicks.idl",
     "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs/msg/Proximity.idl",
     "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs/msg/MotorPower.idl",
+    "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs/msg/ProximityStrength.idl",
     "/opt/ros/humble/share/std_msgs/msg/Bool.idl",
     "/opt/ros/humble/share/std_msgs/msg/Byte.idl",
     "/opt/ros/humble/share/std_msgs/msg/ByteMultiArray.idl",

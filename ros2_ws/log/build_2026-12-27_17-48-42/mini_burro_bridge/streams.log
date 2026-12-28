@@ -1,0 +1,18 @@
+[7.023s] Invoking command in '/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge': PYTHONPATH=/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge/build --no-deps symlink_data
+[8.476s] running develop
+[9.379s] running egg_info
+[9.380s] writing mini_burro_bridge.egg-info/PKG-INFO
+[9.381s] writing dependency_links to mini_burro_bridge.egg-info/dependency_links.txt
+[9.382s] writing entry points to mini_burro_bridge.egg-info/entry_points.txt
+[9.383s] writing requirements to mini_burro_bridge.egg-info/requires.txt
+[9.384s] writing top-level names to mini_burro_bridge.egg-info/top_level.txt
+[9.394s] reading manifest file 'mini_burro_bridge.egg-info/SOURCES.txt'
+[9.399s] writing manifest file 'mini_burro_bridge.egg-info/SOURCES.txt'
+[9.407s] running build_ext
+[9.408s] Creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/python3.10/site-packages/mini-burro-bridge.egg-link (link to .)
+[9.414s] Installing keyboard script to /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/mini_burro_bridge
+[9.416s] Installing serial_bridge script to /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/mini_burro_bridge
+[9.417s] 
+[9.418s] Installed /home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge
+[9.419s] running symlink_data
+[9.634s] Invoked command in '/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge' returned '0': PYTHONPATH=/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge/build --no-deps symlink_data

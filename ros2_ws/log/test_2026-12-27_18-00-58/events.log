@@ -1,0 +1,80 @@
+[0.000000] (-) TimerEvent: {}
+[0.006225] (mini_burro_processing) JobQueued: {'identifier': 'mini_burro_processing', 'dependencies': OrderedDict([('mini_burro_msgs', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs'), ('mini_burro_processing', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_processing')])}
+[0.006494] (mini_burro_processing) JobStarted: {'identifier': 'mini_burro_processing'}
+[0.097207] (-) TimerEvent: {}
+[0.197955] (-) TimerEvent: {}
+[0.298732] (-) TimerEvent: {}
+[0.399456] (-) TimerEvent: {}
+[0.500164] (-) TimerEvent: {}
+[0.600849] (-) TimerEvent: {}
+[0.701524] (-) TimerEvent: {}
+[0.802244] (-) TimerEvent: {}
+[0.902917] (-) TimerEvent: {}
+[1.003640] (-) TimerEvent: {}
+[1.104331] (-) TimerEvent: {}
+[1.205024] (-) TimerEvent: {}
+[1.305811] (-) TimerEvent: {}
+[1.359874] (mini_burro_processing) Command: {'cmd': ['/usr/bin/python3', '-m', 'pytest'], 'cwd': '/home/coltin/mini_burro/ros2_ws/src/mini_burro_processing', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'coltin'), ('SSH_CLIENT', '192.168.1.183 38960 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/coltin'), ('OLDPWD', '/home/coltin/mini_burro'), ('TERM_PROGRAM_VERSION', '1.149.1'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-bdb5b8ca-c715-4aa2-8f39-4dff2703fc39.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/coltin/mini_burro/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'coltin'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/coltin/.local/bin:/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/bin/remote-cli:/home/coltin/.local/bin:/home/coltin/.local/bin:/opt/ros/humble/bin:/home/coltin/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/coltin/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/bin/copilot-shim'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-e45e4f74c2.sock'), ('TERM_PROGRAM', 'vscode'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_processing:/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge:/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '8f6e4cf62dc5d601d61d2ef7ebe6dc5d'), ('SSH_CONNECTION', '192.168.1.183 38960 192.168.1.220 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing:/home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/lib/python3.10/site-packages:/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge:/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/python3.10/site-packages:/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs'), ('PYTHONDONTWRITEBYTECODE', '1'), ('PYTEST_ADDOPTS', '--tb=short --junit-xml=/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/pytest.xml --junit-prefix=mini_burro_processing -o cache_dir=/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/.pytest_cache')]), 'shell': False}
+[1.405982] (-) TimerEvent: {}
+[1.506788] (-) TimerEvent: {}
+[1.607565] (-) TimerEvent: {}
+[1.708333] (-) TimerEvent: {}
+[1.809035] (-) TimerEvent: {}
+[1.909839] (-) TimerEvent: {}
+[2.010614] (-) TimerEvent: {}
+[2.111334] (-) TimerEvent: {}
+[2.212059] (-) TimerEvent: {}
+[2.312920] (-) TimerEvent: {}
+[2.413671] (-) TimerEvent: {}
+[2.514420] (-) TimerEvent: {}
+[2.615144] (-) TimerEvent: {}
+[2.715914] (-) TimerEvent: {}
+[2.816739] (-) TimerEvent: {}
+[2.917472] (-) TimerEvent: {}
+[3.018342] (-) TimerEvent: {}
+[3.119095] (-) TimerEvent: {}
+[3.219970] (-) TimerEvent: {}
+[3.312951] (mini_burro_processing) StdoutLine: {'line': b'\x1b[1m============================= test session starts ==============================\x1b[0m\n'}
+[3.313747] (mini_burro_processing) StdoutLine: {'line': b'platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0\n'}
+[3.320118] (-) TimerEvent: {}
+[3.335490] (mini_burro_processing) StdoutLine: {'line': b'cachedir: /home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/.pytest_cache\n'}
+[3.336286] (mini_burro_processing) StdoutLine: {'line': b'rootdir: /home/coltin/mini_burro/ros2_ws/src/mini_burro_processing\n'}
+[3.336750] (mini_burro_processing) StdoutLine: {'line': b'plugins: ament-xmllint-0.12.15, launch-testing-1.0.16, ament-flake8-0.12.15, ament-copyright-0.12.15, launch-testing-ros-0.19.14, ament-pep257-0.12.15, ament-lint-0.12.15, colcon-core-0.21.3, cov-3.0.0\n'}
+[3.420326] (-) TimerEvent: {}
+[3.521313] (-) TimerEvent: {}
+[3.622429] (-) TimerEvent: {}
+[3.723129] (-) TimerEvent: {}
+[3.824013] (-) TimerEvent: {}
+[3.925012] (-) TimerEvent: {}
+[4.025718] (-) TimerEvent: {}
+[4.126633] (-) TimerEvent: {}
+[4.227464] (-) TimerEvent: {}
+[4.301086] (mini_burro_processing) StdoutLine: {'line': b'\x1b[1mcollecting ... \x1b[0m\x1b[1m\n'}
+[4.321618] (mini_burro_processing) StdoutLine: {'line': b'collecting 0 items                                                             \x1b[0m\x1b[1m\n'}
+[4.322473] (mini_burro_processing) StdoutLine: {'line': b'collected 9 items                                                              \x1b[0m\n'}
+[4.323244] (mini_burro_processing) StdoutLine: {'line': b'\n'}
+[4.327649] (-) TimerEvent: {}
+[4.428360] (-) TimerEvent: {}
+[4.529183] (-) TimerEvent: {}
+[4.630053] (-) TimerEvent: {}
+[4.730753] (-) TimerEvent: {}
+[4.831426] (-) TimerEvent: {}
+[4.932104] (-) TimerEvent: {}
+[5.032876] (-) TimerEvent: {}
+[5.133914] (-) TimerEvent: {}
+[5.234874] (-) TimerEvent: {}
+[5.335983] (-) TimerEvent: {}
+[5.436971] (-) TimerEvent: {}
+[5.538557] (-) TimerEvent: {}
+[5.594246] (mini_burro_processing) StdoutLine: {'line': b'test/test_callbacks.py \x1b[32m.\x1b[0m\x1b[32m.\x1b[0m\x1b[32m.\x1b[0m\x1b[32m                                               [ 33%]\x1b[0m\n'}
+[5.638698] (-) TimerEvent: {}
+[5.640973] (mini_burro_processing) StdoutLine: {'line': b'test/test_processors.py \x1b[32m.\x1b[0m\x1b[32m.\x1b[0m\x1b[32m.\x1b[0m\x1b[32m.\x1b[0m\x1b[32m.\x1b[0m\x1b[32m.\x1b[0m\x1b[32m                                           [100%]\x1b[0m\n'}
+[5.641848] (mini_burro_processing) StdoutLine: {'line': b'\n'}
+[5.642564] (mini_burro_processing) StdoutLine: {'line': b'- generated xml file: /home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/pytest.xml -\n'}
+[5.643060] (mini_burro_processing) StdoutLine: {'line': b'\x1b[32m============================== \x1b[32m\x1b[1m9 passed\x1b[0m\x1b[32m in 2.33s\x1b[0m\x1b[32m ===============================\x1b[0m\n'}
+[5.739020] (-) TimerEvent: {}
+[5.840216] (-) TimerEvent: {}
+[5.941437] (-) TimerEvent: {}
+[5.961174] (mini_burro_processing) CommandEnded: {'returncode': 0}
+[5.963212] (mini_burro_processing) JobEnded: {'identifier': 'mini_burro_processing', 'rc': 0}
+[5.965401] (-) EventReactorShutdown: {}

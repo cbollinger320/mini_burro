@@ -1,0 +1,26 @@
+[7.067s] Invoking command in '/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing': PYTHONPATH=/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/build --no-deps symlink_data
+[8.490s] running develop
+[9.358s] running egg_info
+[9.359s] creating mini_burro_processing.egg-info
+[9.359s] writing mini_burro_processing.egg-info/PKG-INFO
+[9.360s] writing dependency_links to mini_burro_processing.egg-info/dependency_links.txt
+[9.361s] writing entry points to mini_burro_processing.egg-info/entry_points.txt
+[9.362s] writing requirements to mini_burro_processing.egg-info/requires.txt
+[9.363s] writing top-level names to mini_burro_processing.egg-info/top_level.txt
+[9.364s] writing manifest file 'mini_burro_processing.egg-info/SOURCES.txt'
+[9.372s] reading manifest file 'mini_burro_processing.egg-info/SOURCES.txt'
+[9.376s] writing manifest file 'mini_burro_processing.egg-info/SOURCES.txt'
+[9.384s] running build_ext
+[9.385s] Creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/lib/python3.10/site-packages/mini-burro-processing.egg-link (link to .)
+[9.391s] Installing sensor_node script to /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/lib/mini_burro_processing
+[9.395s] 
+[9.398s] Installed /home/coltin/mini_burro/ros2_ws/build/mini_burro_processing
+[9.399s] running symlink_data
+[9.401s] creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/share/ament_index
+[9.403s] creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/share/ament_index/resource_index
+[9.406s] creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/share/ament_index/resource_index/packages
+[9.408s] symbolically linking /home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/resource/mini_burro_processing -> /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/share/ament_index/resource_index/packages
+[9.410s] symbolically linking /home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/package.xml -> /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/share/mini_burro_processing
+[9.413s] creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/share/mini_burro_processing/config
+[9.415s] symbolically linking /home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/config/sensors.yaml -> /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/share/mini_burro_processing/config
+[9.659s] Invoked command in '/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing' returned '0': PYTHONPATH=/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/build --no-deps symlink_data

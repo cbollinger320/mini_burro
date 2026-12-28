@@ -378,6 +378,9 @@ ament_cmake_symlink_install_files("/home/coltin/mini_burro/ros2_ws/src/mini_burr
 # install(FILES "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs/msg/MotorPower.idl" "DESTINATION" "share/mini_burro_msgs/msg")
 ament_cmake_symlink_install_files("/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs" FILES "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs/msg/MotorPower.idl" "DESTINATION" "share/mini_burro_msgs/msg")
 
+# install(FILES "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs/msg/ProximityStrength.idl" "DESTINATION" "share/mini_burro_msgs/msg")
+ament_cmake_symlink_install_files("/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs" FILES "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/rosidl_adapter/mini_burro_msgs/msg/ProximityStrength.idl" "DESTINATION" "share/mini_burro_msgs/msg")
+
 # install(FILES "/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs/msg/ImuCounts.msg" "DESTINATION" "share/mini_burro_msgs/msg")
 ament_cmake_symlink_install_files("/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs" FILES "/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs/msg/ImuCounts.msg" "DESTINATION" "share/mini_burro_msgs/msg")
 
@@ -389,6 +392,9 @@ ament_cmake_symlink_install_files("/home/coltin/mini_burro/ros2_ws/src/mini_burr
 
 # install(FILES "/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs/msg/MotorPower.msg" "DESTINATION" "share/mini_burro_msgs/msg")
 ament_cmake_symlink_install_files("/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs" FILES "/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs/msg/MotorPower.msg" "DESTINATION" "share/mini_burro_msgs/msg")
+
+# install(FILES "/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs/msg/ProximityStrength.msg" "DESTINATION" "share/mini_burro_msgs/msg")
+ament_cmake_symlink_install_files("/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs" FILES "/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs/msg/ProximityStrength.msg" "DESTINATION" "share/mini_burro_msgs/msg")
 
 # install(FILES "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/mini_burro_msgs" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
 ament_cmake_symlink_install_files("/home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs" FILES "/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/mini_burro_msgs" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")

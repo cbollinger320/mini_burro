@@ -73,11 +73,13 @@ mini_burro_msgs__py/CMakeFiles/mini_burro_msgs__py: rosidl_generator_py/mini_bur
 mini_burro_msgs__py/CMakeFiles/mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/_encoder_ticks.py
 mini_burro_msgs__py/CMakeFiles/mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/_proximity.py
 mini_burro_msgs__py/CMakeFiles/mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/_motor_power.py
+mini_burro_msgs__py/CMakeFiles/mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/_proximity_strength.py
 mini_burro_msgs__py/CMakeFiles/mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/__init__.py
 mini_burro_msgs__py/CMakeFiles/mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/_imu_counts_s.c
 mini_burro_msgs__py/CMakeFiles/mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/_encoder_ticks_s.c
 mini_burro_msgs__py/CMakeFiles/mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/_proximity_s.c
 mini_burro_msgs__py/CMakeFiles/mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/_motor_power_s.c
+mini_burro_msgs__py/CMakeFiles/mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/_proximity_strength_s.c
 
 rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/lib/rosidl_generator_py/rosidl_generator_py
 rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_py/__init__.py
@@ -96,6 +98,7 @@ rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fas
 rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/mini_burro_msgs/msg/EncoderTicks.idl
 rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/mini_burro_msgs/msg/Proximity.idl
 rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/mini_burro_msgs/msg/MotorPower.idl
+rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/mini_burro_msgs/msg/ProximityStrength.idl
 rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/share/std_msgs/msg/Bool.idl
 rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/share/std_msgs/msg/Byte.idl
 rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/share/std_msgs/msg/ByteMultiArray.idl
@@ -149,6 +152,9 @@ rosidl_generator_py/mini_burro_msgs/msg/_proximity.py: rosidl_generator_py/mini_
 rosidl_generator_py/mini_burro_msgs/msg/_motor_power.py: rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/mini_burro_msgs/msg/_motor_power.py
 
+rosidl_generator_py/mini_burro_msgs/msg/_proximity_strength.py: rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/mini_burro_msgs/msg/_proximity_strength.py
+
 rosidl_generator_py/mini_burro_msgs/msg/__init__.py: rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/mini_burro_msgs/msg/__init__.py
 
@@ -164,6 +170,9 @@ rosidl_generator_py/mini_burro_msgs/msg/_proximity_s.c: rosidl_generator_py/mini
 rosidl_generator_py/mini_burro_msgs/msg/_motor_power_s.c: rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/mini_burro_msgs/msg/_motor_power_s.c
 
+rosidl_generator_py/mini_burro_msgs/msg/_proximity_strength_s.c: rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/mini_burro_msgs/msg/_proximity_strength_s.c
+
 mini_burro_msgs__py: mini_burro_msgs__py/CMakeFiles/mini_burro_msgs__py
 mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_c.c
 mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
@@ -177,6 +186,8 @@ mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/_motor_power.py
 mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/_motor_power_s.c
 mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/_proximity.py
 mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/_proximity_s.c
+mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/_proximity_strength.py
+mini_burro_msgs__py: rosidl_generator_py/mini_burro_msgs/msg/_proximity_strength_s.c
 mini_burro_msgs__py: mini_burro_msgs__py/CMakeFiles/mini_burro_msgs__py.dir/build.make
 .PHONY : mini_burro_msgs__py
 

@@ -1,0 +1,68 @@
+Experiment 1: linear displacement calibration.
+Description: drive the zumo forward and record its actual displacement, then compare to the sensor node's estimated displacement.
+
+
+Test 1:
+Forward displacement: 30 7/16in = 0.7731125 meters
+Lateral displacement: 23 3/4in turn to the left = 0.60325 meters
+Actual displacement: using pythagorean theorem: c = 0.98061893728209 meters
+Expected displacement: 
+    x: 0.685698838329289
+    y: 0.33466565289581374
+    z: 0.0
+
+    calculated expected displacement: 0.76300982701 meters
+Error (actual - expected) = 0.217609110272 meters
+
+
+Test 2:
+Forward displacement: 31 13/16in = 0.8080375 meters
+Lateral displacement: 25 1/4in turn to the left = 0.64135 meters
+Actual displacement: using pythagorean theorem: c = 1.0316270759854 meters
+Expected displacement: 
+    x: 0.7436999684506918
+    y: 0.31666077880910365
+    z: 0.0
+
+    calculated expected displacement: 0.808309156146 meters
+Error (actual - expected) = 0.223317919839 meters
+
+
+Test 3:
+Forward displacement: 35 3/4in = 0.90805 meters
+Lateral displacement: 26 1/16in turn to the left = 0.6619875 meters
+Actual displacement: using pythagorean theorem: c = 1.1237358464765 meters
+Expected displacement: 
+    x: 0.8050937660784321
+    y: 0.3567419220226618
+    z: 0.0
+
+    calculated expected displacement: 0.880591148665 meters
+Error (actual - expected) = 0.243144697811 meters
+
+
+Experiment 2: Rotation calibration
+Description: rotate in an approximately 90 degree rotation to the right (clockwise), compare against sensor node's estimated heading
+
+Test 1:
+Estimated pose orientation:
+    x: 0.0
+    y: 0.0
+    z: -0.7009318441197494
+    w: 0.7132282593243816
+
+
+Test 2:
+Estimated pose orientation:
+    x: 0.0
+    y: 0.0
+    z: -0.6364889104082028
+    w: 0.7712858529283283
+
+
+Test 3:
+Estimated pose orientation:
+    x: 0.0
+    y: 0.0
+    z: -0.6655526363602269
+    w: 0.7463509149414581

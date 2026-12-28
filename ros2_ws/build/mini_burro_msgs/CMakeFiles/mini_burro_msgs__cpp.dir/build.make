@@ -86,6 +86,11 @@ CMakeFiles/mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail
 CMakeFiles/mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/motor_power__struct.hpp
 CMakeFiles/mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/motor_power__traits.hpp
 CMakeFiles/mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/motor_power__type_support.hpp
+CMakeFiles/mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/proximity_strength.hpp
+CMakeFiles/mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__builder.hpp
+CMakeFiles/mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__struct.hpp
+CMakeFiles/mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__traits.hpp
+CMakeFiles/mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__type_support.hpp
 CMakeFiles/mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
 
 rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp: /opt/ros/humble/lib/rosidl_generator_cpp/rosidl_generator_cpp
@@ -107,6 +112,7 @@ rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp: rosidl_adapter/mini_bur
 rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp: rosidl_adapter/mini_burro_msgs/msg/EncoderTicks.idl
 rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp: rosidl_adapter/mini_burro_msgs/msg/Proximity.idl
 rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp: rosidl_adapter/mini_burro_msgs/msg/MotorPower.idl
+rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp: rosidl_adapter/mini_burro_msgs/msg/ProximityStrength.idl
 rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp: /opt/ros/humble/share/std_msgs/msg/Bool.idl
 rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp: /opt/ros/humble/share/std_msgs/msg/Byte.idl
 rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp: /opt/ros/humble/share/std_msgs/msg/ByteMultiArray.idl
@@ -199,6 +205,21 @@ rosidl_generator_cpp/mini_burro_msgs/msg/detail/motor_power__traits.hpp: rosidl_
 rosidl_generator_cpp/mini_burro_msgs/msg/detail/motor_power__type_support.hpp: rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/mini_burro_msgs/msg/detail/motor_power__type_support.hpp
 
+rosidl_generator_cpp/mini_burro_msgs/msg/proximity_strength.hpp: rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/mini_burro_msgs/msg/proximity_strength.hpp
+
+rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__builder.hpp: rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__builder.hpp
+
+rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__struct.hpp: rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__struct.hpp
+
+rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__traits.hpp: rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__traits.hpp
+
+rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__type_support.hpp: rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__type_support.hpp
+
 mini_burro_msgs__cpp: CMakeFiles/mini_burro_msgs__cpp
 mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/encoder_ticks__builder.hpp
 mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/encoder_ticks__struct.hpp
@@ -216,10 +237,15 @@ mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_
 mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity__struct.hpp
 mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity__traits.hpp
 mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity__type_support.hpp
+mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__builder.hpp
+mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__struct.hpp
+mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__traits.hpp
+mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/detail/proximity_strength__type_support.hpp
 mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/encoder_ticks.hpp
 mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/imu_counts.hpp
 mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/motor_power.hpp
 mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/proximity.hpp
+mini_burro_msgs__cpp: rosidl_generator_cpp/mini_burro_msgs/msg/proximity_strength.hpp
 mini_burro_msgs__cpp: CMakeFiles/mini_burro_msgs__cpp.dir/build.make
 .PHONY : mini_burro_msgs__cpp
 

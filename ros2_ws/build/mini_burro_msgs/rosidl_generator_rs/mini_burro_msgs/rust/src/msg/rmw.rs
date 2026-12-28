@@ -370,3 +370,100 @@ impl rosidl_runtime_rs::RmwMessage for MotorPower where Self: Sized {
 }
 
 
+#[link(name = "mini_burro_msgs__rosidl_typesupport_c")]
+extern "C" {
+    fn rosidl_typesupport_c__get_message_type_support_handle__mini_burro_msgs__msg__ProximityStrength() -> *const std::ffi::c_void;
+}
+
+#[link(name = "mini_burro_msgs__rosidl_generator_c")]
+extern "C" {
+    fn mini_burro_msgs__msg__ProximityStrength__init(msg: *mut ProximityStrength) -> bool;
+    fn mini_burro_msgs__msg__ProximityStrength__Sequence__init(seq: *mut rosidl_runtime_rs::Sequence<ProximityStrength>, size: usize) -> bool;
+    fn mini_burro_msgs__msg__ProximityStrength__Sequence__fini(seq: *mut rosidl_runtime_rs::Sequence<ProximityStrength>);
+    fn mini_burro_msgs__msg__ProximityStrength__Sequence__copy(in_seq: &rosidl_runtime_rs::Sequence<ProximityStrength>, out_seq: *mut rosidl_runtime_rs::Sequence<ProximityStrength>) -> bool;
+}
+
+// Corresponds to mini_burro_msgs__msg__ProximityStrength
+#[cfg_attr(feature = "serde", derive(Deserialize, Serialize))]
+
+/// Fraction of brightness levels detected, [0, 1]. No distance calibration.
+
+#[repr(C)]
+#[derive(Clone, Debug, PartialEq, PartialOrd)]
+pub struct ProximityStrength {
+
+    // This member is not documented.
+    #[allow(missing_docs)]
+    pub header: std_msgs::msg::rmw::Header,
+
+
+    // This member is not documented.
+    #[allow(missing_docs)]
+    pub zumo_us: u32,
+
+
+    // This member is not documented.
+    #[allow(missing_docs)]
+    pub left: f32,
+
+
+    // This member is not documented.
+    #[allow(missing_docs)]
+    pub front_left: f32,
+
+
+    // This member is not documented.
+    #[allow(missing_docs)]
+    pub front_right: f32,
+
+
+    // This member is not documented.
+    #[allow(missing_docs)]
+    pub right: f32,
+
+}
+
+
+
+impl Default for ProximityStrength {
+  fn default() -> Self {
+    unsafe {
+      let mut msg = std::mem::zeroed();
+      if !mini_burro_msgs__msg__ProximityStrength__init(&mut msg as *mut _) {
+        panic!("Call to mini_burro_msgs__msg__ProximityStrength__init() failed");
+      }
+      msg
+    }
+  }
+}
+
+impl rosidl_runtime_rs::SequenceAlloc for ProximityStrength {
+  fn sequence_init(seq: &mut rosidl_runtime_rs::Sequence<Self>, size: usize) -> bool {
+    // SAFETY: This is safe since the pointer is guaranteed to be valid/initialized.
+    unsafe { mini_burro_msgs__msg__ProximityStrength__Sequence__init(seq as *mut _, size) }
+  }
+  fn sequence_fini(seq: &mut rosidl_runtime_rs::Sequence<Self>) {
+    // SAFETY: This is safe since the pointer is guaranteed to be valid/initialized.
+    unsafe { mini_burro_msgs__msg__ProximityStrength__Sequence__fini(seq as *mut _) }
+  }
+  fn sequence_copy(in_seq: &rosidl_runtime_rs::Sequence<Self>, out_seq: &mut rosidl_runtime_rs::Sequence<Self>) -> bool {
+    // SAFETY: This is safe since the pointer is guaranteed to be valid/initialized.
+    unsafe { mini_burro_msgs__msg__ProximityStrength__Sequence__copy(in_seq, out_seq as *mut _) }
+  }
+}
+
+impl rosidl_runtime_rs::Message for ProximityStrength {
+  type RmwMsg = Self;
+  fn into_rmw_message(msg_cow: std::borrow::Cow<'_, Self>) -> std::borrow::Cow<'_, Self::RmwMsg> { msg_cow }
+  fn from_rmw_message(msg: Self::RmwMsg) -> Self { msg }
+}
+
+impl rosidl_runtime_rs::RmwMessage for ProximityStrength where Self: Sized {
+  const TYPE_NAME: &'static str = "mini_burro_msgs/msg/ProximityStrength";
+  fn get_type_support() -> *const std::ffi::c_void {
+    // SAFETY: No preconditions for this function.
+    unsafe { rosidl_typesupport_c__get_message_type_support_handle__mini_burro_msgs__msg__ProximityStrength() }
+  }
+}
+
+

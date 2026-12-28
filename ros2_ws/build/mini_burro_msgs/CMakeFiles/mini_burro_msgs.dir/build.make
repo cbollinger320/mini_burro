@@ -70,6 +70,7 @@ CMakeFiles/mini_burro_msgs: /home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs/
 CMakeFiles/mini_burro_msgs: /home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs/msg/EncoderTicks.msg
 CMakeFiles/mini_burro_msgs: /home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs/msg/Proximity.msg
 CMakeFiles/mini_burro_msgs: /home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs/msg/MotorPower.msg
+CMakeFiles/mini_burro_msgs: /home/coltin/mini_burro/ros2_ws/src/mini_burro_msgs/msg/ProximityStrength.msg
 CMakeFiles/mini_burro_msgs: /opt/ros/humble/share/std_msgs/msg/Bool.idl
 CMakeFiles/mini_burro_msgs: /opt/ros/humble/share/std_msgs/msg/Byte.idl
 CMakeFiles/mini_burro_msgs: /opt/ros/humble/share/std_msgs/msg/ByteMultiArray.idl

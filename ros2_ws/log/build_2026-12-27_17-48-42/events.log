@@ -1,0 +1,864 @@
+[0.000000] (-) TimerEvent: {}
+[0.001870] (mini_burro_msgs) JobQueued: {'identifier': 'mini_burro_msgs', 'dependencies': OrderedDict()}
+[0.002468] (mini_burro_bridge) JobQueued: {'identifier': 'mini_burro_bridge', 'dependencies': OrderedDict([('mini_burro_msgs', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs')])}
+[0.002725] (mini_burro_processing) JobQueued: {'identifier': 'mini_burro_processing', 'dependencies': OrderedDict([('mini_burro_msgs', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs')])}
+[0.003060] (mini_burro_msgs) JobStarted: {'identifier': 'mini_burro_msgs'}
+[0.070505] (mini_burro_msgs) JobProgress: {'identifier': 'mini_burro_msgs', 'progress': 'cmake'}
+[0.076227] (mini_burro_msgs) JobProgress: {'identifier': 'mini_burro_msgs', 'progress': 'build'}
+[0.079494] (mini_burro_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs', '--', '-j4', '-l4'], 'cwd': '/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'coltin'), ('SSH_CLIENT', '192.168.1.183 38960 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/coltin'), ('OLDPWD', '/home/coltin/mini_burro'), ('TERM_PROGRAM_VERSION', '1.149.1'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-bdb5b8ca-c715-4aa2-8f39-4dff2703fc39.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/coltin/mini_burro/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'coltin'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/coltin/.local/bin:/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/bin/remote-cli:/home/coltin/.local/bin:/home/coltin/.local/bin:/opt/ros/humble/bin:/home/coltin/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/coltin/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/bin/copilot-shim'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-e45e4f74c2.sock'), ('TERM_PROGRAM', 'vscode'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge:/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '8f6e4cf62dc5d601d61d2ef7ebe6dc5d'), ('SSH_CONNECTION', '192.168.1.183 38960 192.168.1.220 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge:/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/python3.10/site-packages:/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs:/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge:/opt/ros/humble')]), 'shell': False}
+[0.099810] (-) TimerEvent: {}
+[0.202905] (-) TimerEvent: {}
+[0.303773] (-) TimerEvent: {}
+[0.404629] (-) TimerEvent: {}
+[0.505921] (-) TimerEvent: {}
+[0.606849] (-) TimerEvent: {}
+[0.707700] (-) TimerEvent: {}
+[0.726496] (mini_burro_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.807901] (-) TimerEvent: {}
+[0.908677] (-) TimerEvent: {}
+[1.009445] (-) TimerEvent: {}
+[1.110258] (-) TimerEvent: {}
+[1.211188] (-) TimerEvent: {}
+[1.311981] (-) TimerEvent: {}
+[1.413025] (-) TimerEvent: {}
+[1.500368] (mini_burro_msgs) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.513331] (-) TimerEvent: {}
+[1.598299] (mini_burro_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.613498] (-) TimerEvent: {}
+[1.615077] (mini_burro_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.638531] (mini_burro_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.713752] (-) TimerEvent: {}
+[1.814551] (-) TimerEvent: {}
+[1.915608] (-) TimerEvent: {}
+[1.983453] (mini_burro_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.015766] (-) TimerEvent: {}
+[2.116653] (-) TimerEvent: {}
+[2.194010] (mini_burro_msgs) StdoutLine: {'line': b'-- Found std_msgs: 4.9.2 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[2.216822] (-) TimerEvent: {}
+[2.317541] (-) TimerEvent: {}
+[2.418426] (-) TimerEvent: {}
+[2.519365] (-) TimerEvent: {}
+[2.620160] (-) TimerEvent: {}
+[2.720950] (-) TimerEvent: {}
+[2.821789] (-) TimerEvent: {}
+[2.922654] (-) TimerEvent: {}
+[3.023510] (-) TimerEvent: {}
+[3.124336] (-) TimerEvent: {}
+[3.225438] (-) TimerEvent: {}
+[3.326336] (-) TimerEvent: {}
+[3.427191] (-) TimerEvent: {}
+[3.528146] (-) TimerEvent: {}
+[3.629162] (-) TimerEvent: {}
+[3.729879] (-) TimerEvent: {}
+[3.830655] (-) TimerEvent: {}
+[3.931834] (-) TimerEvent: {}
+[3.974906] (mini_burro_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[4.031966] (-) TimerEvent: {}
+[4.132717] (-) TimerEvent: {}
+[4.233519] (-) TimerEvent: {}
+[4.334242] (-) TimerEvent: {}
+[4.435083] (-) TimerEvent: {}
+[4.535915] (-) TimerEvent: {}
+[4.636715] (-) TimerEvent: {}
+[4.737468] (-) TimerEvent: {}
+[4.838280] (-) TimerEvent: {}
+[4.939096] (-) TimerEvent: {}
+[5.039953] (-) TimerEvent: {}
+[5.140695] (-) TimerEvent: {}
+[5.208668] (mini_burro_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.240884] (-) TimerEvent: {}
+[5.341664] (-) TimerEvent: {}
+[5.442503] (-) TimerEvent: {}
+[5.543272] (-) TimerEvent: {}
+[5.644017] (-) TimerEvent: {}
+[5.744811] (-) TimerEvent: {}
+[5.845684] (-) TimerEvent: {}
+[5.946510] (-) TimerEvent: {}
+[6.047319] (-) TimerEvent: {}
+[6.148059] (-) TimerEvent: {}
+[6.248869] (-) TimerEvent: {}
+[6.349627] (-) TimerEvent: {}
+[6.450362] (-) TimerEvent: {}
+[6.551243] (-) TimerEvent: {}
+[6.652115] (-) TimerEvent: {}
+[6.752887] (-) TimerEvent: {}
+[6.819522] (mini_burro_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.853099] (-) TimerEvent: {}
+[6.951368] (mini_burro_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[6.953339] (-) TimerEvent: {}
+[7.054258] (-) TimerEvent: {}
+[7.085678] (mini_burro_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[7.086502] (mini_burro_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[7.087167] (mini_burro_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so\n'}
+[7.154389] (-) TimerEvent: {}
+[7.255192] (-) TimerEvent: {}
+[7.355940] (-) TimerEvent: {}
+[7.456696] (-) TimerEvent: {}
+[7.557436] (-) TimerEvent: {}
+[7.658148] (-) TimerEvent: {}
+[7.751158] (mini_burro_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[7.758337] (-) TimerEvent: {}
+[7.859166] (-) TimerEvent: {}
+[7.959965] (-) TimerEvent: {}
+[8.060726] (-) TimerEvent: {}
+[8.148696] (mini_burro_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[8.160898] (-) TimerEvent: {}
+[8.221832] (mini_burro_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs\n'}
+[8.261112] (-) TimerEvent: {}
+[8.362103] (-) TimerEvent: {}
+[8.386612] (mini_burro_msgs) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[8.459853] (mini_burro_msgs) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[8.463485] (-) TimerEvent: {}
+[8.475328] (mini_burro_msgs) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[8.522224] (mini_burro_msgs) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_symlink_mini_burro_msgs\n'}
+[8.563724] (-) TimerEvent: {}
+[8.665940] (-) TimerEvent: {}
+[8.768081] (-) TimerEvent: {}
+[8.870123] (-) TimerEvent: {}
+[8.972216] (-) TimerEvent: {}
+[9.074284] (-) TimerEvent: {}
+[9.176847] (-) TimerEvent: {}
+[9.278460] (-) TimerEvent: {}
+[9.380139] (-) TimerEvent: {}
+[9.482081] (-) TimerEvent: {}
+[9.583919] (-) TimerEvent: {}
+[9.685198] (-) TimerEvent: {}
+[9.786460] (-) TimerEvent: {}
+[9.887751] (-) TimerEvent: {}
+[9.989008] (-) TimerEvent: {}
+[10.090561] (-) TimerEvent: {}
+[10.191514] (-) TimerEvent: {}
+[10.242608] (mini_burro_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[10.246804] (mini_burro_msgs) StdoutLine: {'line': b'writing mini_burro_msgs.egg-info/PKG-INFO\n'}
+[10.249607] (mini_burro_msgs) StdoutLine: {'line': b'writing dependency_links to mini_burro_msgs.egg-info/dependency_links.txt\n'}
+[10.250906] (mini_burro_msgs) StdoutLine: {'line': b'writing top-level names to mini_burro_msgs.egg-info/top_level.txt\n'}
+[10.266739] (mini_burro_msgs) StdoutLine: {'line': b"reading manifest file 'mini_burro_msgs.egg-info/SOURCES.txt'\n"}
+[10.271478] (mini_burro_msgs) StdoutLine: {'line': b"writing manifest file 'mini_burro_msgs.egg-info/SOURCES.txt'\n"}
+[10.291892] (-) TimerEvent: {}
+[10.394623] (-) TimerEvent: {}
+[10.445010] (mini_burro_msgs) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_build_mini_burro_msgs_egg\n'}
+[10.494906] (-) TimerEvent: {}
+[10.595785] (-) TimerEvent: {}
+[10.696638] (-) TimerEvent: {}
+[10.721911] (mini_burro_msgs) StdoutLine: {'line': b'[  4%] Built target mini_burro_msgs__rs\n'}
+[10.796815] (-) TimerEvent: {}
+[10.897588] (-) TimerEvent: {}
+[10.998319] (-) TimerEvent: {}
+[11.099098] (-) TimerEvent: {}
+[11.199854] (-) TimerEvent: {}
+[11.300706] (-) TimerEvent: {}
+[11.402264] (-) TimerEvent: {}
+[11.503689] (-) TimerEvent: {}
+[11.604953] (-) TimerEvent: {}
+[11.705869] (-) TimerEvent: {}
+[11.807282] (-) TimerEvent: {}
+[11.892665] (mini_burro_msgs) StdoutLine: {'line': b'[  4%] Built target mini_burro_msgs__cpp\n'}
+[11.907654] (-) TimerEvent: {}
+[11.964278] (mini_burro_msgs) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[12.007986] (-) TimerEvent: {}
+[12.025885] (mini_burro_msgs) StdoutLine: {'line': b'[  7%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[12.048519] (mini_burro_msgs) StdoutLine: {'line': b'[  9%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[12.083123] (mini_burro_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mini_burro_msgs__rosidl_generator_c\x1b[0m\n'}
+[12.108209] (-) TimerEvent: {}
+[12.204577] (mini_burro_msgs) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/imu_counts__functions.c.o\x1b[0m\n'}
+[12.208450] (-) TimerEvent: {}
+[12.310066] (-) TimerEvent: {}
+[12.410914] (-) TimerEvent: {}
+[12.511931] (-) TimerEvent: {}
+[12.613948] (-) TimerEvent: {}
+[12.714887] (-) TimerEvent: {}
+[12.816210] (-) TimerEvent: {}
+[12.917085] (-) TimerEvent: {}
+[13.018757] (-) TimerEvent: {}
+[13.120200] (-) TimerEvent: {}
+[13.221785] (-) TimerEvent: {}
+[13.323188] (-) TimerEvent: {}
+[13.424621] (-) TimerEvent: {}
+[13.526903] (-) TimerEvent: {}
+[13.628604] (-) TimerEvent: {}
+[13.637279] (mini_burro_msgs) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/encoder_ticks__functions.c.o\x1b[0m\n'}
+[13.728795] (-) TimerEvent: {}
+[13.830118] (-) TimerEvent: {}
+[13.931253] (-) TimerEvent: {}
+[13.987024] (mini_burro_msgs) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity__functions.c.o\x1b[0m\n'}
+[14.031547] (-) TimerEvent: {}
+[14.132528] (-) TimerEvent: {}
+[14.233558] (-) TimerEvent: {}
+[14.287308] (mini_burro_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mini_burro_msgs__rosidl_typesupport_cpp\x1b[0m\n'}
+[14.333735] (-) TimerEvent: {}
+[14.358396] (mini_burro_msgs) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/motor_power__functions.c.o\x1b[0m\n'}
+[14.434127] (-) TimerEvent: {}
+[14.447520] (mini_burro_msgs) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mini_burro_msgs/msg/imu_counts__type_support.cpp.o\x1b[0m\n'}
+[14.534803] (-) TimerEvent: {}
+[14.636111] (-) TimerEvent: {}
+[14.737500] (-) TimerEvent: {}
+[14.755803] (mini_burro_msgs) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_c.dir/rosidl_generator_c/mini_burro_msgs/msg/detail/proximity_strength__functions.c.o\x1b[0m\n'}
+[14.837733] (-) TimerEvent: {}
+[14.939387] (-) TimerEvent: {}
+[14.991568] (mini_burro_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mini_burro_msgs__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[15.032119] (mini_burro_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mini_burro_msgs__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[15.039568] (-) TimerEvent: {}
+[15.096639] (mini_burro_msgs) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library libmini_burro_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[15.108306] (mini_burro_msgs) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/imu_counts__type_support.cpp.o\x1b[0m\n'}
+[15.133647] (mini_burro_msgs) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mini_burro_msgs/msg/detail/dds_fastrtps/imu_counts__type_support.cpp.o\x1b[0m\n'}
+[15.139803] (-) TimerEvent: {}
+[15.241380] (-) TimerEvent: {}
+[15.343122] (-) TimerEvent: {}
+[15.441456] (mini_burro_msgs) StdoutLine: {'line': b'[ 23%] Built target mini_burro_msgs__rosidl_generator_c\n'}
+[15.443291] (-) TimerEvent: {}
+[15.488123] (mini_burro_msgs) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/encoder_ticks__type_support.cpp.o\x1b[0m\n'}
+[15.543515] (-) TimerEvent: {}
+[15.646432] (-) TimerEvent: {}
+[15.748408] (-) TimerEvent: {}
+[15.850659] (-) TimerEvent: {}
+[15.952716] (-) TimerEvent: {}
+[16.055126] (-) TimerEvent: {}
+[16.157859] (-) TimerEvent: {}
+[16.260087] (-) TimerEvent: {}
+[16.362231] (-) TimerEvent: {}
+[16.465045] (-) TimerEvent: {}
+[16.567697] (-) TimerEvent: {}
+[16.670491] (-) TimerEvent: {}
+[16.773192] (-) TimerEvent: {}
+[16.875902] (-) TimerEvent: {}
+[16.980214] (-) TimerEvent: {}
+[17.081425] (-) TimerEvent: {}
+[17.182876] (-) TimerEvent: {}
+[17.284244] (-) TimerEvent: {}
+[17.386621] (-) TimerEvent: {}
+[17.488760] (-) TimerEvent: {}
+[17.591073] (-) TimerEvent: {}
+[17.693229] (-) TimerEvent: {}
+[17.794316] (-) TimerEvent: {}
+[17.896953] (-) TimerEvent: {}
+[18.019983] (-) TimerEvent: {}
+[18.024738] (mini_burro_msgs) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mini_burro_msgs/msg/encoder_ticks__type_support.cpp.o\x1b[0m\n'}
+[18.063760] (mini_burro_msgs) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mini_burro_msgs/msg/detail/dds_fastrtps/encoder_ticks__type_support.cpp.o\x1b[0m\n'}
+[18.120242] (-) TimerEvent: {}
+[18.165376] (mini_burro_msgs) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/proximity__type_support.cpp.o\x1b[0m\n'}
+[18.207428] (mini_burro_msgs) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mini_burro_msgs/msg/proximity__type_support.cpp.o\x1b[0m\n'}
+[18.220466] (-) TimerEvent: {}
+[18.321458] (-) TimerEvent: {}
+[18.422262] (-) TimerEvent: {}
+[18.523160] (-) TimerEvent: {}
+[18.624956] (-) TimerEvent: {}
+[18.726002] (-) TimerEvent: {}
+[18.826997] (-) TimerEvent: {}
+[18.928647] (-) TimerEvent: {}
+[19.030003] (-) TimerEvent: {}
+[19.131791] (-) TimerEvent: {}
+[19.233065] (-) TimerEvent: {}
+[19.334103] (-) TimerEvent: {}
+[19.436188] (-) TimerEvent: {}
+[19.538346] (-) TimerEvent: {}
+[19.641240] (-) TimerEvent: {}
+[19.743760] (-) TimerEvent: {}
+[19.846313] (-) TimerEvent: {}
+[19.948630] (-) TimerEvent: {}
+[20.050855] (-) TimerEvent: {}
+[20.054359] (mini_burro_msgs) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/motor_power__type_support.cpp.o\x1b[0m\n'}
+[20.066545] (mini_burro_msgs) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mini_burro_msgs/msg/motor_power__type_support.cpp.o\x1b[0m\n'}
+[20.151966] (-) TimerEvent: {}
+[20.252885] (-) TimerEvent: {}
+[20.353768] (-) TimerEvent: {}
+[20.454819] (-) TimerEvent: {}
+[20.555853] (-) TimerEvent: {}
+[20.656867] (-) TimerEvent: {}
+[20.757951] (-) TimerEvent: {}
+[20.859049] (-) TimerEvent: {}
+[20.960020] (-) TimerEvent: {}
+[21.005734] (mini_burro_msgs) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mini_burro_msgs/msg/detail/dds_fastrtps/proximity__type_support.cpp.o\x1b[0m\n'}
+[21.060307] (-) TimerEvent: {}
+[21.105519] (mini_burro_msgs) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_burro_msgs/msg/detail/proximity_strength__type_support.cpp.o\x1b[0m\n'}
+[21.160708] (-) TimerEvent: {}
+[21.263284] (-) TimerEvent: {}
+[21.365550] (-) TimerEvent: {}
+[21.467372] (-) TimerEvent: {}
+[21.569628] (-) TimerEvent: {}
+[21.671751] (-) TimerEvent: {}
+[21.773813] (-) TimerEvent: {}
+[21.875819] (-) TimerEvent: {}
+[21.976944] (-) TimerEvent: {}
+[22.043452] (mini_burro_msgs) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mini_burro_msgs/msg/proximity_strength__type_support.cpp.o\x1b[0m\n'}
+[22.077257] (-) TimerEvent: {}
+[22.179147] (-) TimerEvent: {}
+[22.280687] (-) TimerEvent: {}
+[22.382349] (-) TimerEvent: {}
+[22.484203] (-) TimerEvent: {}
+[22.585732] (-) TimerEvent: {}
+[22.609288] (mini_burro_msgs) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mini_burro_msgs/msg/detail/dds_fastrtps/motor_power__type_support.cpp.o\x1b[0m\n'}
+[22.686214] (-) TimerEvent: {}
+[22.789027] (-) TimerEvent: {}
+[22.890943] (-) TimerEvent: {}
+[22.993696] (-) TimerEvent: {}
+[23.095760] (-) TimerEvent: {}
+[23.197886] (-) TimerEvent: {}
+[23.301133] (-) TimerEvent: {}
+[23.402942] (-) TimerEvent: {}
+[23.504850] (-) TimerEvent: {}
+[23.606277] (-) TimerEvent: {}
+[23.707708] (-) TimerEvent: {}
+[23.809053] (-) TimerEvent: {}
+[23.896800] (mini_burro_msgs) StdoutLine: {'line': b'[ 42%] \x1b[32m\x1b[1mLinking CXX shared library libmini_burro_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[23.909325] (-) TimerEvent: {}
+[24.010877] (-) TimerEvent: {}
+[24.044870] (mini_burro_msgs) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mini_burro_msgs/msg/detail/dds_fastrtps/proximity_strength__type_support.cpp.o\x1b[0m\n'}
+[24.111139] (-) TimerEvent: {}
+[24.213263] (-) TimerEvent: {}
+[24.225745] (mini_burro_msgs) StdoutLine: {'line': b'[ 45%] \x1b[32m\x1b[1mLinking CXX shared library libmini_burro_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[24.313478] (-) TimerEvent: {}
+[24.359693] (mini_burro_msgs) StdoutLine: {'line': b'[ 45%] Built target mini_burro_msgs__rosidl_typesupport_introspection_cpp\n'}
+[24.413771] (-) TimerEvent: {}
+[24.445253] (mini_burro_msgs) StdoutLine: {'line': b'[ 46%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[24.511317] (mini_burro_msgs) StdoutLine: {'line': b'[ 46%] Built target mini_burro_msgs__rosidl_typesupport_cpp\n'}
+[24.514968] (-) TimerEvent: {}
+[24.587565] (mini_burro_msgs) StdoutLine: {'line': b'[ 48%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[24.615204] (-) TimerEvent: {}
+[24.717674] (-) TimerEvent: {}
+[24.818817] (-) TimerEvent: {}
+[24.919978] (-) TimerEvent: {}
+[25.021609] (-) TimerEvent: {}
+[25.123039] (-) TimerEvent: {}
+[25.224492] (-) TimerEvent: {}
+[25.326422] (-) TimerEvent: {}
+[25.427891] (-) TimerEvent: {}
+[25.529257] (-) TimerEvent: {}
+[25.630650] (-) TimerEvent: {}
+[25.732184] (-) TimerEvent: {}
+[25.833803] (-) TimerEvent: {}
+[25.900648] (mini_burro_msgs) StdoutLine: {'line': b'[ 50%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[25.934020] (-) TimerEvent: {}
+[26.035835] (-) TimerEvent: {}
+[26.136701] (-) TimerEvent: {}
+[26.237672] (-) TimerEvent: {}
+[26.338642] (-) TimerEvent: {}
+[26.439882] (-) TimerEvent: {}
+[26.541193] (-) TimerEvent: {}
+[26.642156] (-) TimerEvent: {}
+[26.743067] (-) TimerEvent: {}
+[26.843934] (-) TimerEvent: {}
+[26.944834] (-) TimerEvent: {}
+[26.962631] (mini_burro_msgs) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX shared library libmini_burro_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[27.045025] (-) TimerEvent: {}
+[27.150494] (-) TimerEvent: {}
+[27.252055] (-) TimerEvent: {}
+[27.353506] (-) TimerEvent: {}
+[27.454917] (-) TimerEvent: {}
+[27.520195] (mini_burro_msgs) StdoutLine: {'line': b'[ 51%] Built target mini_burro_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[27.555190] (-) TimerEvent: {}
+[27.656727] (-) TimerEvent: {}
+[27.711226] (mini_burro_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mini_burro_msgs__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[27.756956] (-) TimerEvent: {}
+[27.812003] (mini_burro_msgs) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mini_burro_msgs/msg/detail/imu_counts__type_support_c.cpp.o\x1b[0m\n'}
+[27.818611] (mini_burro_msgs) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mini_burro_msgs/msg/detail/encoder_ticks__type_support_c.cpp.o\x1b[0m\n'}
+[27.822646] (mini_burro_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mini_burro_msgs__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[27.857224] (-) TimerEvent: {}
+[27.903645] (mini_burro_msgs) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/imu_counts__type_support.c.o\x1b[0m\n'}
+[27.957444] (-) TimerEvent: {}
+[28.059846] (-) TimerEvent: {}
+[28.161317] (-) TimerEvent: {}
+[28.200010] (mini_burro_msgs) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/encoder_ticks__type_support.c.o\x1b[0m\n'}
+[28.213875] (mini_burro_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mini_burro_msgs__rosidl_typesupport_c\x1b[0m\n'}
+[28.261571] (-) TimerEvent: {}
+[28.293469] (mini_burro_msgs) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/imu_counts__type_support.cpp.o\x1b[0m\n'}
+[28.361836] (-) TimerEvent: {}
+[28.462921] (-) TimerEvent: {}
+[28.499901] (mini_burro_msgs) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/proximity__type_support.c.o\x1b[0m\n'}
+[28.562950] (-) TimerEvent: {}
+[28.628188] (mini_burro_msgs) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/encoder_ticks__type_support.cpp.o\x1b[0m\n'}
+[28.663171] (-) TimerEvent: {}
+[28.764190] (-) TimerEvent: {}
+[28.793628] (mini_burro_msgs) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/motor_power__type_support.c.o\x1b[0m\n'}
+[28.864684] (-) TimerEvent: {}
+[28.881346] (mini_burro_msgs) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity__type_support.cpp.o\x1b[0m\n'}
+[28.964970] (-) TimerEvent: {}
+[29.065869] (-) TimerEvent: {}
+[29.084661] (mini_burro_msgs) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mini_burro_msgs/msg/detail/proximity_strength__type_support.c.o\x1b[0m\n'}
+[29.122969] (mini_burro_msgs) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/motor_power__type_support.cpp.o\x1b[0m\n'}
+[29.166201] (-) TimerEvent: {}
+[29.268157] (-) TimerEvent: {}
+[29.370562] (-) TimerEvent: {}
+[29.390589] (mini_burro_msgs) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mini_burro_msgs/msg/proximity_strength__type_support.cpp.o\x1b[0m\n'}
+[29.401437] (mini_burro_msgs) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking C shared library libmini_burro_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[29.470858] (-) TimerEvent: {}
+[29.572859] (-) TimerEvent: {}
+[29.632599] (mini_burro_msgs) StdoutLine: {'line': b'[ 71%] Built target mini_burro_msgs__rosidl_typesupport_introspection_c\n'}
+[29.673137] (-) TimerEvent: {}
+[29.692246] (mini_burro_msgs) StdoutLine: {'line': b'[ 73%] \x1b[32m\x1b[1mLinking CXX shared library libmini_burro_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[29.705057] (mini_burro_msgs) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mini_burro_msgs/msg/detail/proximity__type_support_c.cpp.o\x1b[0m\n'}
+[29.773381] (-) TimerEvent: {}
+[29.875496] (-) TimerEvent: {}
+[29.977711] (-) TimerEvent: {}
+[30.040595] (mini_burro_msgs) StdoutLine: {'line': b'[ 75%] Built target mini_burro_msgs__rosidl_typesupport_c\n'}
+[30.077969] (-) TimerEvent: {}
+[30.094483] (mini_burro_msgs) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mini_burro_msgs/msg/detail/motor_power__type_support_c.cpp.o\x1b[0m\n'}
+[30.178268] (-) TimerEvent: {}
+[30.180373] (mini_burro_msgs) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mini_burro_msgs/msg/detail/proximity_strength__type_support_c.cpp.o\x1b[0m\n'}
+[30.278507] (-) TimerEvent: {}
+[30.379958] (-) TimerEvent: {}
+[30.482228] (-) TimerEvent: {}
+[30.583918] (-) TimerEvent: {}
+[30.685699] (-) TimerEvent: {}
+[30.787939] (-) TimerEvent: {}
+[30.893763] (-) TimerEvent: {}
+[30.996672] (-) TimerEvent: {}
+[31.098634] (-) TimerEvent: {}
+[31.200762] (-) TimerEvent: {}
+[31.302909] (-) TimerEvent: {}
+[31.404757] (-) TimerEvent: {}
+[31.506933] (-) TimerEvent: {}
+[31.609471] (-) TimerEvent: {}
+[31.712008] (-) TimerEvent: {}
+[31.814045] (-) TimerEvent: {}
+[31.916107] (-) TimerEvent: {}
+[32.019760] (-) TimerEvent: {}
+[32.120659] (-) TimerEvent: {}
+[32.221625] (-) TimerEvent: {}
+[32.268596] (mini_burro_msgs) StdoutLine: {'line': b'[ 79%] \x1b[32m\x1b[1mLinking CXX shared library libmini_burro_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[32.321845] (-) TimerEvent: {}
+[32.422803] (-) TimerEvent: {}
+[32.523804] (-) TimerEvent: {}
+[32.624790] (-) TimerEvent: {}
+[32.669273] (mini_burro_msgs) StdoutLine: {'line': b'[ 79%] Built target mini_burro_msgs__rosidl_typesupport_fastrtps_c\n'}
+[32.725046] (-) TimerEvent: {}
+[32.775520] (mini_burro_msgs) StdoutLine: {'line': b'[ 79%] Built target mini_burro_msgs\n'}
+[32.825293] (-) TimerEvent: {}
+[32.888244] (mini_burro_msgs) StdoutLine: {'line': b'[ 81%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[32.925463] (-) TimerEvent: {}
+[33.026303] (-) TimerEvent: {}
+[33.127138] (-) TimerEvent: {}
+[33.227950] (-) TimerEvent: {}
+[33.328664] (-) TimerEvent: {}
+[33.429471] (-) TimerEvent: {}
+[33.530653] (-) TimerEvent: {}
+[33.631403] (-) TimerEvent: {}
+[33.732177] (-) TimerEvent: {}
+[33.832928] (-) TimerEvent: {}
+[33.933667] (-) TimerEvent: {}
+[34.034477] (-) TimerEvent: {}
+[34.135194] (-) TimerEvent: {}
+[34.235905] (-) TimerEvent: {}
+[34.336636] (-) TimerEvent: {}
+[34.437409] (-) TimerEvent: {}
+[34.538176] (-) TimerEvent: {}
+[34.638921] (-) TimerEvent: {}
+[34.739623] (-) TimerEvent: {}
+[34.840364] (-) TimerEvent: {}
+[34.941093] (-) TimerEvent: {}
+[35.041812] (-) TimerEvent: {}
+[35.142495] (-) TimerEvent: {}
+[35.243261] (-) TimerEvent: {}
+[35.344220] (-) TimerEvent: {}
+[35.444931] (-) TimerEvent: {}
+[35.545690] (-) TimerEvent: {}
+[35.646366] (-) TimerEvent: {}
+[35.747146] (-) TimerEvent: {}
+[35.847876] (-) TimerEvent: {}
+[35.948621] (-) TimerEvent: {}
+[36.049351] (-) TimerEvent: {}
+[36.150044] (-) TimerEvent: {}
+[36.250797] (-) TimerEvent: {}
+[36.351489] (-) TimerEvent: {}
+[36.452475] (-) TimerEvent: {}
+[36.553825] (-) TimerEvent: {}
+[36.654759] (-) TimerEvent: {}
+[36.665072] (mini_burro_msgs) StdoutLine: {'line': b'[ 81%] Built target mini_burro_msgs__py\n'}
+[36.733030] (mini_burro_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mini_burro_msgs__rosidl_generator_py\x1b[0m\n'}
+[36.754822] (-) TimerEvent: {}
+[36.855670] (-) TimerEvent: {}
+[36.862609] (mini_burro_msgs) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_py.dir/rosidl_generator_py/mini_burro_msgs/msg/_encoder_ticks_s.c.o\x1b[0m\n'}
+[36.871687] (mini_burro_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_py.dir/rosidl_generator_py/mini_burro_msgs/msg/_motor_power_s.c.o\x1b[0m\n'}
+[36.872684] (mini_burro_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_py.dir/rosidl_generator_py/mini_burro_msgs/msg/_imu_counts_s.c.o\x1b[0m\n'}
+[36.878028] (mini_burro_msgs) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_py.dir/rosidl_generator_py/mini_burro_msgs/msg/_proximity_s.c.o\x1b[0m\n'}
+[36.955829] (-) TimerEvent: {}
+[37.056740] (-) TimerEvent: {}
+[37.161283] (-) TimerEvent: {}
+[37.263084] (-) TimerEvent: {}
+[37.364712] (-) TimerEvent: {}
+[37.466456] (-) TimerEvent: {}
+[37.568530] (-) TimerEvent: {}
+[37.665002] (mini_burro_msgs) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_generator_py.dir/rosidl_generator_py/mini_burro_msgs/msg/_proximity_strength_s.c.o\x1b[0m\n'}
+[37.668679] (-) TimerEvent: {}
+[37.769446] (-) TimerEvent: {}
+[37.870193] (-) TimerEvent: {}
+[37.971143] (-) TimerEvent: {}
+[38.072185] (-) TimerEvent: {}
+[38.172924] (-) TimerEvent: {}
+[38.243128] (mini_burro_msgs) StdoutLine: {'line': b'[ 90%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/mini_burro_msgs/libmini_burro_msgs__rosidl_generator_py.so\x1b[0m\n'}
+[38.273137] (-) TimerEvent: {}
+[38.374080] (-) TimerEvent: {}
+[38.475141] (-) TimerEvent: {}
+[38.491680] (mini_burro_msgs) StdoutLine: {'line': b'[ 90%] Built target mini_burro_msgs__rosidl_generator_py\n'}
+[38.557714] (mini_burro_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mini_burro_msgs__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[38.559445] (mini_burro_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mini_burro_msgs__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[38.560706] (mini_burro_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mini_burro_msgs__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[38.575385] (-) TimerEvent: {}
+[38.639010] (mini_burro_msgs) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[38.646619] (mini_burro_msgs) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[38.656026] (mini_burro_msgs) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding C object CMakeFiles/mini_burro_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[38.675753] (-) TimerEvent: {}
+[38.776746] (-) TimerEvent: {}
+[38.877617] (-) TimerEvent: {}
+[38.978755] (-) TimerEvent: {}
+[39.080103] (-) TimerEvent: {}
+[39.182892] (-) TimerEvent: {}
+[39.285483] (-) TimerEvent: {}
+[39.387600] (-) TimerEvent: {}
+[39.392251] (mini_burro_msgs) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\x1b[0m\n'}
+[39.396728] (mini_burro_msgs) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\x1b[0m\n'}
+[39.406094] (mini_burro_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\x1b[0m\n'}
+[39.487895] (-) TimerEvent: {}
+[39.590330] (-) TimerEvent: {}
+[39.687642] (mini_burro_msgs) StdoutLine: {'line': b'[100%] Built target mini_burro_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[39.690544] (-) TimerEvent: {}
+[39.693118] (mini_burro_msgs) StdoutLine: {'line': b'[100%] Built target mini_burro_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[39.707527] (mini_burro_msgs) StdoutLine: {'line': b'[100%] Built target mini_burro_msgs__rosidl_typesupport_c__pyext\n'}
+[39.762730] (mini_burro_msgs) CommandEnded: {'returncode': 0}
+[39.768910] (mini_burro_msgs) JobProgress: {'identifier': 'mini_burro_msgs', 'progress': 'install'}
+[39.790743] (-) TimerEvent: {}
+[39.815784] (mini_burro_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs'], 'cwd': '/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'coltin'), ('SSH_CLIENT', '192.168.1.183 38960 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/coltin'), ('OLDPWD', '/home/coltin/mini_burro'), ('TERM_PROGRAM_VERSION', '1.149.1'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-bdb5b8ca-c715-4aa2-8f39-4dff2703fc39.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/coltin/mini_burro/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'coltin'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/coltin/.local/bin:/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/bin/remote-cli:/home/coltin/.local/bin:/home/coltin/.local/bin:/opt/ros/humble/bin:/home/coltin/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/coltin/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/bin/copilot-shim'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-e45e4f74c2.sock'), ('TERM_PROGRAM', 'vscode'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge:/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/coltin/mini_burro/ros2_ws/build/mini_burro_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '8f6e4cf62dc5d601d61d2ef7ebe6dc5d'), ('SSH_CONNECTION', '192.168.1.183 38960 192.168.1.220 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge:/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/python3.10/site-packages:/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs:/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge:/opt/ros/humble')]), 'shell': False}
+[39.854423] (mini_burro_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[39.864028] (mini_burro_msgs) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[39.866302] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/ament_index/resource_index/rosidl_interfaces/mini_burro_msgs\n'}
+[39.877315] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__functions.h\n'}
+[39.878601] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__struct.h\n'}
+[39.880033] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__type_support.h\n'}
+[39.881390] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__functions.h\n'}
+[39.882855] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__struct.h\n'}
+[39.884264] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__type_support.h\n'}
+[39.885868] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__functions.h\n'}
+[39.887540] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__struct.h\n'}
+[39.889107] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__type_support.h\n'}
+[39.890571] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__functions.h\n'}
+[39.891295] (-) TimerEvent: {}
+[39.892523] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__struct.h\n'}
+[39.893776] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__type_support.h\n'}
+[39.894674] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity_strength__functions.h\n'}
+[39.931663] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity_strength__struct.h\n'}
+[39.968719] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity_strength__type_support.h\n'}
+[39.991554] (-) TimerEvent: {}
+[40.006573] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/encoder_ticks.h\n'}
+[40.007608] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/imu_counts.h\n'}
+[40.008799] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/motor_power.h\n'}
+[40.010012] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/proximity.h\n'}
+[40.010676] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/proximity_strength.h\n'}
+[40.050341] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[40.051821] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/library_path.sh\n'}
+[40.055881] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/library_path.dsv\n'}
+[40.063279] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__rosidl_typesupport_fastrtps_c.h\n'}
+[40.064827] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__rosidl_typesupport_fastrtps_c.h\n'}
+[40.066490] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__rosidl_typesupport_fastrtps_c.h\n'}
+[40.067836] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__rosidl_typesupport_fastrtps_c.h\n'}
+[40.068478] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity_strength__rosidl_typesupport_fastrtps_c.h\n'}
+[40.091770] (-) TimerEvent: {}
+[40.106347] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[40.110216] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__rosidl_typesupport_introspection_c.h\n'}
+[40.111504] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__rosidl_typesupport_introspection_c.h\n'}
+[40.112793] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__rosidl_typesupport_introspection_c.h\n'}
+[40.114229] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__rosidl_typesupport_introspection_c.h\n'}
+[40.115278] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity_strength__rosidl_typesupport_introspection_c.h\n'}
+[40.153139] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[40.158169] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__builder.hpp\n'}
+[40.159725] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__struct.hpp\n'}
+[40.161290] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__traits.hpp\n'}
+[40.162939] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__type_support.hpp\n'}
+[40.164593] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__builder.hpp\n'}
+[40.166033] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__struct.hpp\n'}
+[40.167615] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__traits.hpp\n'}
+[40.169048] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__type_support.hpp\n'}
+[40.170292] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__builder.hpp\n'}
+[40.171696] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__struct.hpp\n'}
+[40.173104] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__traits.hpp\n'}
+[40.174479] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__type_support.hpp\n'}
+[40.175966] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__builder.hpp\n'}
+[40.177578] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__struct.hpp\n'}
+[40.178629] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__traits.hpp\n'}
+[40.179897] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__type_support.hpp\n'}
+[40.180560] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity_strength__builder.hpp\n'}
+[40.191920] (-) TimerEvent: {}
+[40.216947] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity_strength__struct.hpp\n'}
+[40.253975] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity_strength__traits.hpp\n'}
+[40.292165] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity_strength__type_support.hpp\n'}
+[40.292850] (-) TimerEvent: {}
+[40.330196] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/encoder_ticks.hpp\n'}
+[40.331260] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/imu_counts.hpp\n'}
+[40.332765] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/motor_power.hpp\n'}
+[40.333946] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/proximity.hpp\n'}
+[40.334600] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/proximity_strength.hpp\n'}
+[40.371799] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[40.378056] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[40.379408] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[40.380877] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[40.382122] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[40.382772] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity_strength__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[40.393045] (-) TimerEvent: {}
+[40.420399] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[40.424400] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/encoder_ticks__rosidl_typesupport_introspection_cpp.hpp\n'}
+[40.425872] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/imu_counts__rosidl_typesupport_introspection_cpp.hpp\n'}
+[40.427508] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/motor_power__rosidl_typesupport_introspection_cpp.hpp\n'}
+[40.429058] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity__rosidl_typesupport_introspection_cpp.hpp\n'}
+[40.429776] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/include/mini_burro_msgs/mini_burro_msgs/msg/detail/proximity_strength__rosidl_typesupport_introspection_cpp.hpp\n'}
+[40.469463] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/pythonpath.sh\n'}
+[40.473337] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/pythonpath.dsv\n'}
+[40.476242] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs-0.1.0-py3.10.egg-info/PKG-INFO\n'}
+[40.477542] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs-0.1.0-py3.10.egg-info/SOURCES.txt\n'}
+[40.478970] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs-0.1.0-py3.10.egg-info/dependency_links.txt\n'}
+[40.480440] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs-0.1.0-py3.10.egg-info/top_level.txt\n'}
+[40.489543] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/__init__.py\n'}
+[40.490752] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[40.491934] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[40.493059] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/_mini_burro_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[40.493502] (-) TimerEvent: {}
+[40.494241] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/libmini_burro_msgs__rosidl_generator_py.so\n'}
+[40.495487] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[40.496634] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[40.497784] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[40.499057] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/__init__.py\n'}
+[40.500363] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_encoder_ticks.py\n'}
+[40.501870] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_encoder_ticks_s.c\n'}
+[40.502953] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_imu_counts.py\n'}
+[40.504141] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_imu_counts_s.c\n'}
+[40.505311] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_motor_power.py\n'}
+[40.506449] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_motor_power_s.c\n'}
+[40.507657] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_proximity.py\n'}
+[40.508811] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_proximity_s.c\n'}
+[40.509460] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_proximity_strength.py\n'}
+[40.544338] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_proximity_strength_s.c\n'}
+[40.584852] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[40.587360] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[40.590300] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/mini_burro_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[40.593676] (-) TimerEvent: {}
+[40.594796] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/rust/Cargo.toml\n'}
+[40.595909] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/rust/build.rs\n'}
+[40.597540] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/rust/src/lib.rs\n'}
+[40.599207] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/rust/src/msg.rs\n'}
+[40.600666] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/rust/src/msg/rmw.rs\n'}
+[40.602144] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/ImuCounts.idl\n'}
+[40.603513] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/EncoderTicks.idl\n'}
+[40.604768] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/Proximity.idl\n'}
+[40.606063] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/MotorPower.idl\n'}
+[40.606862] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/ProximityStrength.idl\n'}
+[40.644250] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/ImuCounts.msg\n'}
+[40.645910] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/EncoderTicks.msg\n'}
+[40.647140] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/Proximity.msg\n'}
+[40.648352] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/MotorPower.msg\n'}
+[40.649122] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/msg/ProximityStrength.msg\n'}
+[40.687382] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/ament_index/resource_index/package_run_dependencies/mini_burro_msgs\n'}
+[40.688595] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/ament_index/resource_index/parent_prefix_path/mini_burro_msgs\n'}
+[40.689837] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/ament_prefix_path.sh\n'}
+[40.693994] (-) TimerEvent: {}
+[40.694997] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/ament_prefix_path.dsv\n'}
+[40.696145] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/path.sh\n'}
+[40.698151] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/environment/path.dsv\n'}
+[40.699800] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/local_setup.bash\n'}
+[40.701595] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/local_setup.sh\n'}
+[40.703288] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/local_setup.zsh\n'}
+[40.705513] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/local_setup.dsv\n'}
+[40.706376] (mini_burro_msgs) StdoutLine: {'line': b'-- Symlinking: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/package.dsv\n'}
+[40.745393] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/ament_index/resource_index/packages/mini_burro_msgs\n'}
+[40.746546] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[40.748170] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[40.749642] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[40.751090] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[40.752496] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[40.753835] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[40.755270] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[40.756666] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[40.757737] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgsConfig.cmake\n'}
+[40.758723] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgsConfig-version.cmake\n'}
+[40.759815] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/package.xml\n'}
+[40.765877] (mini_burro_msgs) StdoutLine: {'line': b'-- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_generator_c.so\n'}
+[40.769960] (mini_burro_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_generator_c.so" to ""\n'}
+[40.774059] (mini_burro_msgs) StdoutLine: {'line': b'-- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[40.778374] (mini_burro_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[40.781314] (mini_burro_msgs) StdoutLine: {'line': b'-- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_introspection_c.so\n'}
+[40.785272] (mini_burro_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[40.789555] (mini_burro_msgs) StdoutLine: {'line': b'-- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_c.so\n'}
+[40.793104] (mini_burro_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_c.so" to ""\n'}
+[40.794270] (-) TimerEvent: {}
+[40.797071] (mini_burro_msgs) StdoutLine: {'line': b'-- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[40.801561] (mini_burro_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[40.805775] (mini_burro_msgs) StdoutLine: {'line': b'-- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[40.810115] (mini_burro_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[40.812892] (mini_burro_msgs) StdoutLine: {'line': b'-- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_cpp.so\n'}
+[40.816372] (mini_burro_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[40.894422] (-) TimerEvent: {}
+[40.995296] (-) TimerEvent: {}
+[41.063291] (mini_burro_msgs) StdoutLine: {'line': b"Listing '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs'...\n"}
+[41.066067] (mini_burro_msgs) StdoutLine: {'line': b"Compiling '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/__init__.py'...\n"}
+[41.067319] (mini_burro_msgs) StdoutLine: {'line': b"Listing '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg'...\n"}
+[41.068400] (mini_burro_msgs) StdoutLine: {'line': b"Compiling '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/__init__.py'...\n"}
+[41.069647] (mini_burro_msgs) StdoutLine: {'line': b"Compiling '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_encoder_ticks.py'...\n"}
+[41.070847] (mini_burro_msgs) StdoutLine: {'line': b"Compiling '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_imu_counts.py'...\n"}
+[41.072001] (mini_burro_msgs) StdoutLine: {'line': b"Compiling '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_motor_power.py'...\n"}
+[41.073409] (mini_burro_msgs) StdoutLine: {'line': b"Compiling '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_proximity.py'...\n"}
+[41.074742] (mini_burro_msgs) StdoutLine: {'line': b"Compiling '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages/mini_burro_msgs/msg/_proximity_strength.py'...\n"}
+[41.095472] (-) TimerEvent: {}
+[41.097192] (mini_burro_msgs) StdoutLine: {'line': b'-- Installing: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_generator_py.so\n'}
+[41.101464] (mini_burro_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib/libmini_burro_msgs__rosidl_generator_py.so" to ""\n'}
+[41.106965] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_generator_cExport.cmake\n'}
+[41.107750] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[41.110439] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[41.111340] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[41.113849] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[41.114563] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[41.117328] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_cExport.cmake\n'}
+[41.118085] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[41.120536] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_generator_cppExport.cmake\n'}
+[41.123283] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[41.124093] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[41.126912] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[41.127728] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[41.130553] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[41.131476] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/mini_burro_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[41.134153] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_generator_pyExport.cmake\n'}
+[41.135054] (mini_burro_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/share/mini_burro_msgs/cmake/export_mini_burro_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[41.145093] (mini_burro_msgs) CommandEnded: {'returncode': 0}
+[41.195618] (-) TimerEvent: {}
+[41.296212] (-) TimerEvent: {}
+[41.305987] (mini_burro_msgs) JobEnded: {'identifier': 'mini_burro_msgs', 'rc': 0}
+[41.310563] (mini_burro_bridge) JobStarted: {'identifier': 'mini_burro_bridge'}
+[41.340426] (mini_burro_processing) JobStarted: {'identifier': 'mini_burro_processing'}
+[41.396467] (-) TimerEvent: {}
+[41.497368] (-) TimerEvent: {}
+[41.598140] (-) TimerEvent: {}
+[41.698894] (-) TimerEvent: {}
+[41.799704] (-) TimerEvent: {}
+[41.900514] (-) TimerEvent: {}
+[42.001259] (-) TimerEvent: {}
+[42.101994] (-) TimerEvent: {}
+[42.202719] (-) TimerEvent: {}
+[42.303426] (-) TimerEvent: {}
+[42.404156] (-) TimerEvent: {}
+[42.504884] (-) TimerEvent: {}
+[42.605670] (-) TimerEvent: {}
+[42.706584] (-) TimerEvent: {}
+[42.807602] (-) TimerEvent: {}
+[42.908363] (-) TimerEvent: {}
+[43.009107] (-) TimerEvent: {}
+[43.109969] (-) TimerEvent: {}
+[43.210816] (-) TimerEvent: {}
+[43.311550] (-) TimerEvent: {}
+[43.412309] (-) TimerEvent: {}
+[43.513019] (-) TimerEvent: {}
+[43.613715] (-) TimerEvent: {}
+[43.714454] (-) TimerEvent: {}
+[43.815531] (-) TimerEvent: {}
+[43.916412] (-) TimerEvent: {}
+[44.017588] (-) TimerEvent: {}
+[44.118527] (-) TimerEvent: {}
+[44.219630] (-) TimerEvent: {}
+[44.320504] (-) TimerEvent: {}
+[44.421560] (-) TimerEvent: {}
+[44.522510] (-) TimerEvent: {}
+[44.623755] (-) TimerEvent: {}
+[44.724598] (-) TimerEvent: {}
+[44.825427] (-) TimerEvent: {}
+[44.926209] (-) TimerEvent: {}
+[45.026990] (-) TimerEvent: {}
+[45.127815] (-) TimerEvent: {}
+[45.228751] (-) TimerEvent: {}
+[45.329648] (-) TimerEvent: {}
+[45.431066] (-) TimerEvent: {}
+[45.531994] (-) TimerEvent: {}
+[45.632845] (-) TimerEvent: {}
+[45.733613] (-) TimerEvent: {}
+[45.834475] (-) TimerEvent: {}
+[45.935404] (-) TimerEvent: {}
+[46.036356] (-) TimerEvent: {}
+[46.137346] (-) TimerEvent: {}
+[46.238277] (-) TimerEvent: {}
+[46.339492] (-) TimerEvent: {}
+[46.440445] (-) TimerEvent: {}
+[46.542175] (-) TimerEvent: {}
+[46.644193] (-) TimerEvent: {}
+[46.746827] (-) TimerEvent: {}
+[46.850070] (-) TimerEvent: {}
+[46.950940] (-) TimerEvent: {}
+[47.052057] (-) TimerEvent: {}
+[47.153110] (-) TimerEvent: {}
+[47.253884] (-) TimerEvent: {}
+[47.354631] (-) TimerEvent: {}
+[47.455489] (-) TimerEvent: {}
+[47.556247] (-) TimerEvent: {}
+[47.656958] (-) TimerEvent: {}
+[47.757708] (-) TimerEvent: {}
+[47.858557] (-) TimerEvent: {}
+[47.959672] (-) TimerEvent: {}
+[48.060426] (-) TimerEvent: {}
+[48.161505] (-) TimerEvent: {}
+[48.264352] (-) TimerEvent: {}
+[48.328168] (mini_burro_bridge) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge/build', '--no-deps', 'symlink_data'], 'cwd': '/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'coltin'), ('SSH_CLIENT', '192.168.1.183 38960 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/coltin'), ('OLDPWD', '/home/coltin/mini_burro'), ('TERM_PROGRAM_VERSION', '1.149.1'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-bdb5b8ca-c715-4aa2-8f39-4dff2703fc39.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/coltin/mini_burro/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'coltin'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/coltin/.local/bin:/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/bin/remote-cli:/home/coltin/.local/bin:/home/coltin/.local/bin:/opt/ros/humble/bin:/home/coltin/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/coltin/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/bin/copilot-shim'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-e45e4f74c2.sock'), ('TERM_PROGRAM', 'vscode'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge:/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '8f6e4cf62dc5d601d61d2ef7ebe6dc5d'), ('SSH_CONNECTION', '192.168.1.183 38960 192.168.1.220 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/python3.10/site-packages:/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge:/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/python3.10/site-packages:/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs')]), 'shell': False}
+[48.364618] (-) TimerEvent: {}
+[48.397676] (mini_burro_processing) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/build', '--no-deps', 'symlink_data'], 'cwd': '/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'coltin'), ('SSH_CLIENT', '192.168.1.183 38960 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/coltin'), ('OLDPWD', '/home/coltin/mini_burro'), ('TERM_PROGRAM_VERSION', '1.149.1'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-bdb5b8ca-c715-4aa2-8f39-4dff2703fc39.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/coltin/mini_burro/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'coltin'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/coltin/.local/bin:/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/bin/remote-cli:/home/coltin/.local/bin:/home/coltin/.local/bin:/opt/ros/humble/bin:/home/coltin/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/coltin/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/coltin/.vscode-server/cli/servers/Stable-b26542a094470aaf60ce086474e7ff20588b3d0f/server/bin/copilot-shim'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-e45e4f74c2.sock'), ('TERM_PROGRAM', 'vscode'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge:/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '8f6e4cf62dc5d601d61d2ef7ebe6dc5d'), ('SSH_CONNECTION', '192.168.1.183 38960 192.168.1.220 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/lib/python3.10/site-packages:/home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge:/home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/python3.10/site-packages:/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/coltin/mini_burro/ros2_ws/install/mini_burro_msgs')]), 'shell': False}
+[48.464793] (-) TimerEvent: {}
+[48.566126] (-) TimerEvent: {}
+[48.667025] (-) TimerEvent: {}
+[48.767886] (-) TimerEvent: {}
+[48.868736] (-) TimerEvent: {}
+[48.971037] (-) TimerEvent: {}
+[49.071809] (-) TimerEvent: {}
+[49.172567] (-) TimerEvent: {}
+[49.273320] (-) TimerEvent: {}
+[49.374078] (-) TimerEvent: {}
+[49.475021] (-) TimerEvent: {}
+[49.575916] (-) TimerEvent: {}
+[49.677005] (-) TimerEvent: {}
+[49.777845] (-) TimerEvent: {}
+[49.786335] (mini_burro_bridge) StdoutLine: {'line': b'running develop\n'}
+[49.830406] (mini_burro_processing) StdoutLine: {'line': b'running develop\n'}
+[49.878016] (-) TimerEvent: {}
+[49.978892] (-) TimerEvent: {}
+[50.079739] (-) TimerEvent: {}
+[50.180541] (-) TimerEvent: {}
+[50.281684] (-) TimerEvent: {}
+[50.382926] (-) TimerEvent: {}
+[50.484050] (-) TimerEvent: {}
+[50.585154] (-) TimerEvent: {}
+[50.686307] (-) TimerEvent: {}
+[50.689369] (mini_burro_bridge) StdoutLine: {'line': b'running egg_info\n'}
+[50.690269] (mini_burro_bridge) StdoutLine: {'line': b'writing mini_burro_bridge.egg-info/PKG-INFO\n'}
+[50.691474] (mini_burro_bridge) StdoutLine: {'line': b'writing dependency_links to mini_burro_bridge.egg-info/dependency_links.txt\n'}
+[50.692697] (mini_burro_bridge) StdoutLine: {'line': b'writing entry points to mini_burro_bridge.egg-info/entry_points.txt\n'}
+[50.693640] (mini_burro_bridge) StdoutLine: {'line': b'writing requirements to mini_burro_bridge.egg-info/requires.txt\n'}
+[50.694835] (mini_burro_bridge) StdoutLine: {'line': b'writing top-level names to mini_burro_bridge.egg-info/top_level.txt\n'}
+[50.698341] (mini_burro_processing) StdoutLine: {'line': b'running egg_info\n'}
+[50.699185] (mini_burro_processing) StdoutLine: {'line': b'creating mini_burro_processing.egg-info\n'}
+[50.700030] (mini_burro_processing) StdoutLine: {'line': b'writing mini_burro_processing.egg-info/PKG-INFO\n'}
+[50.700780] (mini_burro_processing) StdoutLine: {'line': b'writing dependency_links to mini_burro_processing.egg-info/dependency_links.txt\n'}
+[50.701573] (mini_burro_processing) StdoutLine: {'line': b'writing entry points to mini_burro_processing.egg-info/entry_points.txt\n'}
+[50.702335] (mini_burro_processing) StdoutLine: {'line': b'writing requirements to mini_burro_processing.egg-info/requires.txt\n'}
+[50.703163] (mini_burro_processing) StdoutLine: {'line': b'writing top-level names to mini_burro_processing.egg-info/top_level.txt\n'}
+[50.704295] (mini_burro_processing) StdoutLine: {'line': b"writing manifest file 'mini_burro_processing.egg-info/SOURCES.txt'\n"}
+[50.705062] (mini_burro_bridge) StdoutLine: {'line': b"reading manifest file 'mini_burro_bridge.egg-info/SOURCES.txt'\n"}
+[50.709671] (mini_burro_bridge) StdoutLine: {'line': b"writing manifest file 'mini_burro_bridge.egg-info/SOURCES.txt'\n"}
+[50.712754] (mini_burro_processing) StdoutLine: {'line': b"reading manifest file 'mini_burro_processing.egg-info/SOURCES.txt'\n"}
+[50.716428] (mini_burro_processing) StdoutLine: {'line': b"writing manifest file 'mini_burro_processing.egg-info/SOURCES.txt'\n"}
+[50.717611] (mini_burro_bridge) StdoutLine: {'line': b'running build_ext\n'}
+[50.718474] (mini_burro_bridge) StdoutLine: {'line': b'Creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/python3.10/site-packages/mini-burro-bridge.egg-link (link to .)\n'}
+[50.723992] (mini_burro_processing) StdoutLine: {'line': b'running build_ext\n'}
+[50.724782] (mini_burro_bridge) StdoutLine: {'line': b'Installing keyboard script to /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/mini_burro_bridge\n'}
+[50.725800] (mini_burro_processing) StdoutLine: {'line': b'Creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/lib/python3.10/site-packages/mini-burro-processing.egg-link (link to .)\n'}
+[50.726391] (mini_burro_bridge) StdoutLine: {'line': b'Installing serial_bridge script to /home/coltin/mini_burro/ros2_ws/install/mini_burro_bridge/lib/mini_burro_bridge\n'}
+[50.727670] (mini_burro_bridge) StdoutLine: {'line': b'\n'}
+[50.728233] (mini_burro_bridge) StdoutLine: {'line': b'Installed /home/coltin/mini_burro/ros2_ws/build/mini_burro_bridge\n'}
+[50.729251] (mini_burro_bridge) StdoutLine: {'line': b'running symlink_data\n'}
+[50.731129] (mini_burro_processing) StdoutLine: {'line': b'Installing sensor_node script to /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/lib/mini_burro_processing\n'}
+[50.734295] (mini_burro_processing) StdoutLine: {'line': b'\n'}
+[50.737311] (mini_burro_processing) StdoutLine: {'line': b'Installed /home/coltin/mini_burro/ros2_ws/build/mini_burro_processing\n'}
+[50.739341] (mini_burro_processing) StdoutLine: {'line': b'running symlink_data\n'}
+[50.741035] (mini_burro_processing) StdoutLine: {'line': b'creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/share/ament_index\n'}
+[50.742898] (mini_burro_processing) StdoutLine: {'line': b'creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/share/ament_index/resource_index\n'}
+[50.745054] (mini_burro_processing) StdoutLine: {'line': b'creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/share/ament_index/resource_index/packages\n'}
+[50.747384] (mini_burro_processing) StdoutLine: {'line': b'symbolically linking /home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/resource/mini_burro_processing -> /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/share/ament_index/resource_index/packages\n'}
+[50.749609] (mini_burro_processing) StdoutLine: {'line': b'symbolically linking /home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/package.xml -> /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/share/mini_burro_processing\n'}
+[50.752068] (mini_burro_processing) StdoutLine: {'line': b'creating /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/share/mini_burro_processing/config\n'}
+[50.754307] (mini_burro_processing) StdoutLine: {'line': b'symbolically linking /home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/config/sensors.yaml -> /home/coltin/mini_burro/ros2_ws/install/mini_burro_processing/share/mini_burro_processing/config\n'}
+[50.786867] (-) TimerEvent: {}
+[50.888789] (-) TimerEvent: {}
+[50.942669] (mini_burro_bridge) CommandEnded: {'returncode': 0}
+[50.988945] (-) TimerEvent: {}
+[50.993262] (mini_burro_bridge) JobEnded: {'identifier': 'mini_burro_bridge', 'rc': 0}
+[50.998718] (mini_burro_processing) CommandEnded: {'returncode': 0}
+[51.040852] (mini_burro_processing) JobEnded: {'identifier': 'mini_burro_processing', 'rc': 0}
+[51.043842] (-) EventReactorShutdown: {}

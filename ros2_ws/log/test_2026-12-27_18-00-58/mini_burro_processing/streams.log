@@ -1,0 +1,16 @@
+[1.358s] Invoking command in '/home/coltin/mini_burro/ros2_ws/src/mini_burro_processing': PYTEST_ADDOPTS=--tb=short --junit-xml=/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/pytest.xml --junit-prefix=mini_burro_processing -o cache_dir=/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/.pytest_cache PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 -m pytest
+[3.307s] [1m============================= test session starts ==============================[0m
+[3.308s] platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0
+[3.330s] cachedir: /home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/.pytest_cache
+[3.330s] rootdir: /home/coltin/mini_burro/ros2_ws/src/mini_burro_processing
+[3.330s] plugins: ament-xmllint-0.12.15, launch-testing-1.0.16, ament-flake8-0.12.15, ament-copyright-0.12.15, launch-testing-ros-0.19.14, ament-pep257-0.12.15, ament-lint-0.12.15, colcon-core-0.21.3, cov-3.0.0
+[4.295s] [1mcollecting ... [0m[1m
+[4.316s] collecting 0 items                                                             [0m[1m
+[4.316s] collected 9 items                                                              [0m
+[4.317s] 
+[5.588s] test/test_callbacks.py [32m.[0m[32m.[0m[32m.[0m[32m                                               [ 33%][0m
+[5.635s] test/test_processors.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                           [100%][0m
+[5.636s] 
+[5.636s] - generated xml file: /home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/pytest.xml -
+[5.637s] [32m============================== [32m[1m9 passed[0m[32m in 2.33s[0m[32m ===============================[0m
+[5.955s] Invoked command in '/home/coltin/mini_burro/ros2_ws/src/mini_burro_processing' returned '0': PYTEST_ADDOPTS=--tb=short --junit-xml=/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/pytest.xml --junit-prefix=mini_burro_processing -o cache_dir=/home/coltin/mini_burro/ros2_ws/build/mini_burro_processing/.pytest_cache PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 -m pytest
