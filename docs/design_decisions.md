@@ -11,4 +11,8 @@ After doing initial displacement calibration, it seems like my assumptions that 
 | mm per tick                  | 0.10173      | 0.13468     | 0.13299         |
 | Expected ticks per meter     | 9,830        | 7,425       | 7,519           |
 
-This is a table showing calculated values between 100:1 and 75:1 motors using pololu's documentation, next to my experimental results. My experimental results have a 1.25% error with the 75:1 gear ratio model of the polulu Zumo32U4. Given that I found this robot in the Drexel IEEE storage closet in an unsealed box for the 100:1 model, it is very likely that it was mixed up with the 75:1 model when put away. I will be moving forward with 75:1 gear ratio moving forward.
+I found this robot in the Drexel IEEE storage closet in an unsealed 100:1 box. The measured distance per tick was about 1.25% below the 75.81:1 model prediction. I chose 75.81 as a working assumption with a 39 mm effective diameter. Confirming the actual gearbox requires a separate check, such as counting encoder ticks per full drive sprocket revolution.
+
+### Motor trim
+
+[Experiment 4](initial_displacement_calibrations) showed a pooled 2.73% excess in right encoder ticks during forward travel. The bridge scales the right command by 0.97345 after validating the original request. Applying trim once in `Control.request()` keeps scheduling independent of power correction. The encoder data stays unchanged. The run-to-run variation warrants a comparison drive before relying on this trim.

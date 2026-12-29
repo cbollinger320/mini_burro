@@ -49,10 +49,10 @@ class TestRos(unittest.TestCase):
                 executor.spin_once(timeout_sec=.005)
             if select.select([master], [], [], 0)[0]:
                 wire += os.read(master, 4096)
-            if b'CMD,75,-75\n' in wire and wire.endswith(b'CMD,0,0\n'):
+            if b'CMD,75,-73\n' in wire and wire.endswith(b'CMD,0,0\n'):
                 break
         self.assertEqual(received['ENC'].left, 204)
         self.assertEqual(received['IMU'].gz, 554)
         self.assertEqual(received['PRX'].right, 4)
-        self.assertIn(b'CMD,75,-75\n', wire)
+        self.assertIn(b'CMD,75,-73\n', wire)
         self.assertTrue(wire.endswith(b'CMD,0,0\n'))

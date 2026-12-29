@@ -41,6 +41,13 @@ Estimated displacement:
 Error (actual - Estimated) = 0.243144697811 meters
 
 
+Calculated results (Experiments 1–3 used gear_ratio 100.37, motor_cpr 12,
+effective_diameter_m 0.039 and track_separation_m 0.085).
+The displacement magnitude fell short by 22.19%, 21.65% and 21.64%
+(mean 21.83%). The mean-distance ratio suggests an effective diameter of
+about 49.9 mm with the old gearing. The curved runs mix heading and scale
+errors, so this estimate was discarded in favor of Experiment 3.
+
 Experiment 2: Rotation calibration
 Description: rotate in an approximately 90 degree rotation to the right (clockwise), compare against sensor node's estimated heading
 
@@ -69,6 +76,21 @@ Estimated pose orientation:
 
 
 
+Calculated yaw = 2 * atan2(z, w), converted to degrees.
+Trials 1–3 gave -89.00°, -79.06° and -83.45° (mean -83.84°).
+Assuming each actual turn was -90°, the mean absolute error was 6.16°.
+
+Effective track separation b is a turning calibration parameter. Since
+yaw change = (right ticks - left ticks) * meters_per_tick / b, changing
+the distance scale also changes the inferred separation.
+
+  Original ratio 100.37: b = 0.085 * 83.838 / 90 = 0.07918 m
+  Revised ratio 75.81:  b = 0.07918 * 100.37 / 75.81 ≈ 0.10483 m
+
+The 104.83 mm estimate extrapolates from the original approximate turns.
+Keep 85 mm configured until a measured turn verifies the revised value.
+Track slip can change this result across surfaces.
+
 Experiment 3:
 Description: slowly pushing the zumo forward 1 meter with motors disabled, recording the initial and final encoder ticks and comparing to the pose estimation.
 Test 1:
@@ -78,7 +100,7 @@ Estimated position:
     x: 0.7486423465386701
     y: -0.06631437001418858
     z: 0.0
-Error: 
+Error (1 m minus estimated displacement) = 0.248426 m (24.84%)
 
 Test 2:
 Initial Encoder ticks (left,right): (0,0)
@@ -87,17 +109,30 @@ Estimated position:
     x: 0.7669159298920327
     y: -0.012644727471268104
     z: 0.0
-Error: 
+Error (1 m minus estimated displacement) = 0.232980 m (23.30%)
 
-Test 2:
+Test 3:
 Initial Encoder ticks (left,right): (0,0)
 Final encoder ticks (left,right): (7673,7565)
 Estimated position: 
     x: 0.7720202345532118
     y: -0.06483897141097605
     z: 0.0
-Error: 
+Error (1 m minus estimated displacement) = 0.225262 m (22.53%)
 
+
+Mean track ticks per trial = (change in left + change in right) / 2.
+The three runs gave 7397.5, 7541.5 and 7619 ticks. Mean displacement
+shortfall was 23.56% under the original configuration.
+
+  Measured k = 3 m / 22558 ticks = 0.000132991 m/tick
+  Model k = pi * 0.039 / (gear_ratio * 12)
+  Original k (100.37) = 0.000101725 m/tick
+  Revised k (75.81) = 0.000134681 m/tick
+
+The revised model predicts mean track travel of 1.0127 m per measured
+meter. The gearbox ratio remains an inference assuming 39 mm effective
+diameter and negligible slip. Only the gear ratio was changed in sensors.yaml.
 
 Experiment 4: Calculating track velocity ratio
 Description: since the Zumo has such a severe leftward turn, we will record initial and final encoder ticks over a 3 second forward movement interval and calculate a track velocity ratio to apply to all movement as a trim
@@ -116,3 +151,20 @@ Test 3:
 Initial encoder ticks: (0,0)
 Final encoder ticks: (2773,2800)
 Movement time: 3.29s
+
+Calculated track velocity ratios for equal forward commands, before trim.
+The common elapsed time cancels in each right/left ratio.
+
+Trial    Left delta    Right delta    Right / left    Right excess
+1              2873           3006          1.0463           4.63%
+2              2788           2858          1.0251           2.51%
+3              2773           2800          1.0097           0.97%
+Pooled         8434           8664          1.0273           2.73%
+
+The right encoder accumulated more ticks in all three runs, consistent
+with the leftward drift. Assuming similar track geometry and locally
+proportional motor response, start with left_motor_trim = 1.0 and
+right_motor_trim = 8434 / 8664 ≈ 0.97345. A request of (100, 100)
+becomes (100, 97). This fixed correction is a starting point because
+the imbalance varied. Compare lateral drift over the same distance and
+surface with trim enabled and disabled. Reverse and pivots are unverified.

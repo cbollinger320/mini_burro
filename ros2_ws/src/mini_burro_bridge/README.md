@@ -35,6 +35,14 @@ Verify the firmware has a working independent command timeout. Stop the monitor 
 
 Tap W/S for forward/reverse, A/D for pivot, space to stop, Q to quit. Each key event publishes one request. A held key relies on terminal repeat, so movement can pause before repeats begin. Check both encoder signs and the stop on release. The keyboard can use --ros-args -p power:=75. Use only one command publisher. The bridge checks power_limit (default 100, range 1–400) at startup. Restart to change settings. The motor topic only exists in enabled mode unless an external publisher creates it.
 
+## Motor trim
+
+The bridge reads `left_motor_trim` (1.0) and `right_motor_trim` (0.97345) at startup. Each multiplier must be greater than zero and at most 1.0. Control.request checks the original power against the limit before scaling and rounding to integer motor power. The timer repeats the stored result. An input of (100, 100) sends (100, 97). The ROS topic shows the original request.
+
+Only forward travel was measured. Check reverse and turns separately. To compare with the untrimmed baseline, start the bridge with
+
+    ros2 run mini_burro_bridge serial_bridge --ros-args -p enable_motors:=true -p right_motor_trim:=1.0
+
 ## Contract
 
 All topic names are relative to the node namespace. Sensor messages have a ROS receipt header and uint32 zumo_us. For consecutive samples from one stream compute (new - old) & 0xffffffff in Python. Restart integration on reboot or implausible gaps. A serial timestamp is not a ROS epoch stamp.

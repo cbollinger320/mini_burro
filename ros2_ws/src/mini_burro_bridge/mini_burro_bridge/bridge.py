@@ -25,7 +25,9 @@ class Bridge(Node):
         limit = self.declare_parameter('power_limit', 100).value
         if not 1 <= limit <= 400:
             raise ValueError('power_limit must be between 1 and 400')
-        self.control = Control(limit)
+        left_trim = self.declare_parameter('left_motor_trim', 1.0).value
+        right_trim = self.declare_parameter('right_motor_trim', 0.97345).value
+        self.control = Control(limit, left_motor_trim=left_trim, right_motor_trim=right_trim)
         self.outputs = {k: self.create_publisher(cls, topic, 10)
                         for k, (cls, topic, _, _) in ROUTES.items()}
         if self.drive:
@@ -39,7 +41,9 @@ class Bridge(Node):
         try:
             if self.drive:
                 self.link.send_motor_command(*STOP)
-            self.get_logger().info(f'{port} | motors enabled: {self.drive} | limit: {limit}')
+            self.get_logger().info(
+                f'{port} | motors enabled: {self.drive} | limit: {limit} '
+                f'| trim L/R: {left_trim}/{right_trim}')
         except Exception:
             self.link.close()
             raise
