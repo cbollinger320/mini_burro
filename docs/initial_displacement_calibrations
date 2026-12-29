@@ -1,44 +1,44 @@
 Experiment 1: linear displacement calibration.
 Description: drive the zumo forward and record its actual displacement, then compare to the sensor node's estimated displacement.
-
+Surface material is hardwood floors. 100 motor power used. potential sources of error are human innaccuracies, motor encoder tolerances, and measurment innacuracies.
 
 Test 1:
 Forward displacement: 30 7/16in = 0.7731125 meters
 Lateral displacement: 23 3/4in turn to the left = 0.60325 meters
 Actual displacement: using pythagorean theorem: c = 0.98061893728209 meters
-Expected displacement: 
+Estimated displacement: 
     x: 0.685698838329289
     y: 0.33466565289581374
     z: 0.0
 
-    calculated expected displacement: 0.76300982701 meters
-Error (actual - expected) = 0.217609110272 meters
+    calculated Estimated displacement: 0.76300982701 meters
+Error (actual - Estimated) = 0.217609110272 meters
 
 
 Test 2:
 Forward displacement: 31 13/16in = 0.8080375 meters
 Lateral displacement: 25 1/4in turn to the left = 0.64135 meters
 Actual displacement: using pythagorean theorem: c = 1.0316270759854 meters
-Expected displacement: 
+Estimated displacement: 
     x: 0.7436999684506918
     y: 0.31666077880910365
     z: 0.0
 
-    calculated expected displacement: 0.808309156146 meters
-Error (actual - expected) = 0.223317919839 meters
+    calculated Estimated displacement: 0.808309156146 meters
+Error (actual - Estimated) = 0.223317919839 meters
 
 
 Test 3:
 Forward displacement: 35 3/4in = 0.90805 meters
 Lateral displacement: 26 1/16in turn to the left = 0.6619875 meters
 Actual displacement: using pythagorean theorem: c = 1.1237358464765 meters
-Expected displacement: 
+Estimated displacement: 
     x: 0.8050937660784321
     y: 0.3567419220226618
     z: 0.0
 
-    calculated expected displacement: 0.880591148665 meters
-Error (actual - expected) = 0.243144697811 meters
+    calculated Estimated displacement: 0.880591148665 meters
+Error (actual - Estimated) = 0.243144697811 meters
 
 
 Experiment 2: Rotation calibration
@@ -66,3 +66,53 @@ Estimated pose orientation:
     y: 0.0
     z: -0.6655526363602269
     w: 0.7463509149414581
+
+
+
+Experiment 3:
+Description: slowly pushing the zumo forward 1 meter with motors disabled, recording the initial and final encoder ticks and comparing to the pose estimation.
+Test 1:
+Initial Encoder ticks (left,right): (-1,-2)
+Final encoder ticks (left,right): (7456,7336)
+Estimated position: 
+    x: 0.7486423465386701
+    y: -0.06631437001418858
+    z: 0.0
+Error: 
+
+Test 2:
+Initial Encoder ticks (left,right): (0,0)
+Final encoder ticks (left,right): (7552,7531)
+Estimated position: 
+    x: 0.7669159298920327
+    y: -0.012644727471268104
+    z: 0.0
+Error: 
+
+Test 2:
+Initial Encoder ticks (left,right): (0,0)
+Final encoder ticks (left,right): (7673,7565)
+Estimated position: 
+    x: 0.7720202345532118
+    y: -0.06483897141097605
+    z: 0.0
+Error: 
+
+
+Experiment 4: Calculating track velocity ratio
+Description: since the Zumo has such a severe leftward turn, we will record initial and final encoder ticks over a 3 second forward movement interval and calculate a track velocity ratio to apply to all movement as a trim
+
+Test 1: 
+Initial encoder ticks: (4,3)
+Final encoder ticks: (2877,3009)
+Movement time: 3.76s
+
+Test 2: 
+Initial encoder ticks: (-5,2)
+Final encoder ticks: (2783,2860)
+Movement time: 3.32s
+
+Test 3: 
+Initial encoder ticks: (0,0)
+Final encoder ticks: (2773,2800)
+Movement time: 3.29s

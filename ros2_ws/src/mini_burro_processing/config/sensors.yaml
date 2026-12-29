@@ -4,7 +4,7 @@ sensor_node:
     track_separation_m: 0.085
     effective_diameter_m: 0.039
     max_track_speed_mps: 1.0
-    gear_ratio: 100.37
+    gear_ratio: 75.81
     motor_cpr: 12
     max_gap_us: 200000
     # Zumo32U4IMU enableDefault(), verify on the installed board.
