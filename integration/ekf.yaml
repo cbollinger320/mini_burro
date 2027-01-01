@@ -1,0 +1,27 @@
+# Loaded by robot.launch.py. Each mask has five xyz triples in this order:
+# position, orientation, velocity, angular velocity, acceleration.
+common:
+  frequency: 30.0
+  sensor_timeout: 0.2
+  two_d_mode: true
+  publish_tf: true
+  print_diagnostics: true
+  odom_frame: odom
+  base_link_frame: base_link
+  world_frame: odom
+  odom0: /wheel/odom
+  odom0_queue_size: 5
+  # Avoid double-counting position and heading integrated from the same ticks.
+  odom0_config: [false, false, false,
+                 false, false, false,
+                 true,  false, false,
+                 false, false, true,
+                 false, false, false]
+gyro:
+  imu0: /imu/data_raw
+  imu0_queue_size: 5
+  imu0_config: [false, false, false,
+                false, false, false,
+                false, false, false,
+                false, false, true,
+                false, false, false]

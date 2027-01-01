@@ -1,0 +1,28 @@
+cmake_minimum_required(VERSION 3.16)
+project(mini_burro_slam)
+find_package(ament_cmake REQUIRED)
+find_package(rclcpp REQUIRED)
+find_package(sensor_msgs REQUIRED)
+find_package(geometry_msgs REQUIRED)
+find_package(nav_msgs REQUIRED)
+find_package(std_msgs REQUIRED)
+find_package(Eigen3 REQUIRED)
+find_package(Pangolin REQUIRED)
+find_package(OpenCV 4.4 REQUIRED)
+set(ORB "$ENV{ORB_SLAM3_ROOT}" CACHE PATH "Built upstream ORB-SLAM3 checkout")
+if(NOT EXISTS "${ORB}/lib/libORB_SLAM3.so")
+  message(FATAL_ERROR "Set ORB_SLAM3_ROOT first. See integration/README.md")
+endif()
+add_executable(mono src/mono.cpp)
+target_compile_features(mono PRIVATE cxx_std_17)
+target_compile_options(mono PRIVATE -march=native)
+target_include_directories(mono SYSTEM PRIVATE
+  ${ORB} ${ORB}/include ${ORB}/include/CameraModels ${ORB}/Thirdparty/Sophus
+  ${OpenCV_INCLUDE_DIRS} ${Pangolin_INCLUDE_DIRS})
+ament_target_dependencies(mono rclcpp sensor_msgs geometry_msgs nav_msgs std_msgs)
+target_link_libraries(mono "${ORB}/lib/libORB_SLAM3.so" Eigen3::Eigen
+  ${OpenCV_LIBS} ${Pangolin_LIBRARIES})
+set_target_properties(mono PROPERTIES INSTALL_RPATH
+  "${ORB}/lib;${ORB}/Thirdparty/DBoW2/lib;${ORB}/Thirdparty/g2o/lib")
+install(TARGETS mono DESTINATION lib/${PROJECT_NAME})
+ament_package()
